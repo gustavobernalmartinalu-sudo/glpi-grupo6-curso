@@ -1,0 +1,720 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261130212537K9MIMK</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>202611302125378GVSSO</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Curso GLPI</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1796067611303</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>9544951b-34fd-4e61-862a-2c08efc258fe</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1 Prospección del mercado</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1 Prospección del mercado</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>1 Prospección del mercado</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>9544951b-34fd-4e61-862a-2c08efc258fe</odePageId>
+      <odeBlockId>block-mx2buryv-a5s7fshhf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>9544951b-34fd-4e61-862a-2c08efc258fe</odePageId>
+          <odeBlockId>block-mx2buryv-a5s7fshhf</odeBlockId>
+          <odeIdeviceId>idevice-1795986271254-f1t7txie1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Antes de incorporar una nueva tecnología a nuestra cartera de servicios para clientes como la Academia Julio Verne, hemos analizado la implantación real, la demanda laboral, los competidores y la madurez de GLPI (Gestionnaire Libre de Parc Informatique).</p>
+<p>¿Quién usa GLPI?</p>
+<p>-Sectores y perfiles: GLPI tiene una fuerte presencia en administraciones públicas, universidades, centros educativos, hospitales, consultoras TIC y medianas o grandes empresas que requieren gestionar un parque informático amplio bajo estándares ITIL sin costes de licencia por agente.</p>
+<p>-Cifras globales: Según los datos publicados en la web oficial de GLPI Project a noviembre de 2026, la solución supera los 11 millones de usuarios activos en más de 186 países, respaldada por una red de más de 86 socios oficiales.</p>
+<p>Organizaciones conocidas que lo utilizan:</p>
+<p>-Econocom, una multinacional europea de servicios digitales: gestiona más de 2 millones de activos y 260.000 tickets anuales mediante GLPI.</p>
+<p>-Grupo DPSP, la segunda mayor cadena farmacéutica de Brasil: da soporte interno a 29.000 empleados y 1.700 puntos de venta.</p>
+<p>-HIMOINSA, una multinacional española del sector energético con sede en Murcia: utiliza GLPI para centralizar la gestión de incidencias de TI de su plantilla.</p>
+<p>¿Hay empleo en España y en Andalucía?</p>
+<p>-Demanda en España: En una búsqueda realizada en noviembre de 2026 en portales especializados como LinkedIn España e InfoJobs, aparecen decenas de ofertas específicas que exigen administración o desarrollo sobre GLPI, y varios miles donde se solicita como herramienta valorada en puestos de soporte técnico N1/N2 y administración de sistemas.</p>
+<p>-Demanda en Andalucía: En provincias como Sevilla y Málaga, consultoras tecnológicas y empresas de servicios gestionados demandan perfiles de Técnico/a de Soporte Microinformático, Administrador/a de Sistemas y Consultor/a ITSM con experiencia en GLPI.</p>
+<p>-Perfiles y rangos salariales según InfoJobs y Tecnoempleo a noviembre de 2026:</p>
+<p>-Técnico/a de Soporte / Helpdesk trabaja mediante el uso diario de GLPI para gestión de incidencias: entre 18.000 € y 25.000 € brutos/año.</p>
+<p>-Administrador/a o Consultor/a GLPI / ITSM trabaja con implantación, reglas de negocio, integración y PHP: entre 26.000 € y 40.000 € brutos/año según experiencia.</p>
+<p>¿Con qué compite?</p>
+<p>-osTicket: Es más ligero y sencillo de instalar si únicamente se busca un sistema básico de tickets, pero carece de inventario automático nativo, CMDB, gestión de contratos, licencias y ciclo de vida de activos que sí ofrece GLPI de serie.</p>
+<p>-Odoo Helpdesk / IT: Resulta muy útil en empresas que ya usan el ERP Odoo para facturación o ventas, pero su módulo avanzado de soporte requiere suscripción Enterprise de pago, frente a la gratuidad total de GLPI.</p>
+<p>-Jira Service Management / ServiceNow: Son referentes en grandes corporaciones con flujos DevOps complejos, pero tienen un coste elevado por agente y mes y alojan los datos en la nube del proveedor, mientras que GLPI garantiza control total en infraestructura propia on-premise y cero costes de licencias.</p>
+<p>¿Está viva la tecnología?</p>
+<p>-Frecuencia de versiones y última versión: GLPI mantiene un ciclo de lanzamientos anuales muy activo impulsado por la empresa francesa Teclib' en su repositorio oficial de GitHub (github.com -Consultado en noviembre de 2026). La rama GLPI 11 lanzada en octubre de 2025 cuenta con soporte comunitario activo hasta octubre de 2027, tiene versiones de mantenimiento 11.0.x, conviviendo con el reciente lanzamiento de la rama 12.0 en octubre de 2026.</p>
+<p>-Comunidad: Su repositorio oficial en GitHub supera las 4.000 estrellas, cuenta con cientos de colaboradores activos, traducción a más de 60 idiomas y un catálogo, Marketplace, con decenas de plugins mantenidos por la comunidad y socios oficiales.</p>
+<p>¿Qué formación existe?</p>
+<p>-Certificaciones y cursos oficiales: A través de GLPI Training de Teclib' (glpi-project.org - Consultado en noviembre de 2026), existen cursos oficiales presenciales y online, GLPI Administration, GLPI Plugins y GLPI Foundation para partners, con exámenes de certificación que acreditan el dominio técnico de la herramienta.</p>
+<p>Conclusión</p>
+<p>Recomendamos a la empresa incorporar GLPI 11 a su catálogo de servicios. Es una solución madura, 100 % libre, sin costes de licencia ni límite de activos, con soporte activo hasta finales de 2027 y una alta demanda en pymes, centros educativos y administraciones que buscan aplicar buenas prácticas ITIL manteniendo el control total sobre sus datos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1795986271254-f1t7txie1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Antes de incorporar una nueva tecnología a nuestra cartera de servicios para clientes como la Academia Julio Verne, hemos analizado la implantación real, la demanda laboral, los competidores y la madurez de GLPI (Gestionnaire Libre de Parc Informatique).</p>\n<p>¿Quién usa GLPI?</p>\n<p>-Sectores y perfiles: GLPI tiene una fuerte presencia en administraciones públicas, universidades, centros educativos, hospitales, consultoras TIC y medianas o grandes empresas que requieren gestionar un parque informático amplio bajo estándares ITIL sin costes de licencia por agente.</p>\n<p>-Cifras globales: Según los datos publicados en la web oficial de GLPI Project a noviembre de 2026, la solución supera los 11 millones de usuarios activos en más de 186 países, respaldada por una red de más de 86 socios oficiales.</p>\n<p>Organizaciones conocidas que lo utilizan:</p>\n<p>-Econocom, una multinacional europea de servicios digitales: gestiona más de 2 millones de activos y 260.000 tickets anuales mediante GLPI.</p>\n<p>-Grupo DPSP, la segunda mayor cadena farmacéutica de Brasil: da soporte interno a 29.000 empleados y 1.700 puntos de venta.</p>\n<p>-HIMOINSA, una multinacional española del sector energético con sede en Murcia: utiliza GLPI para centralizar la gestión de incidencias de TI de su plantilla.</p>\n<p>¿Hay empleo en España y en Andalucía?</p>\n<p>-Demanda en España: En una búsqueda realizada en noviembre de 2026 en portales especializados como LinkedIn España e InfoJobs, aparecen decenas de ofertas específicas que exigen administración o desarrollo sobre GLPI, y varios miles donde se solicita como herramienta valorada en puestos de soporte técnico N1/N2 y administración de sistemas.</p>\n<p>-Demanda en Andalucía: En provincias como Sevilla y Málaga, consultoras tecnológicas y empresas de servicios gestionados demandan perfiles de Técnico/a de Soporte Microinformático, Administrador/a de Sistemas y Consultor/a ITSM con experiencia en GLPI.</p>\n<p>-Perfiles y rangos salariales según InfoJobs y Tecnoempleo a noviembre de 2026:</p>\n<p>-Técnico/a de Soporte / Helpdesk trabaja mediante el uso diario de GLPI para gestión de incidencias: entre 18.000 € y 25.000 € brutos/año.</p>\n<p>-Administrador/a o Consultor/a GLPI / ITSM trabaja con implantación, reglas de negocio, integración y PHP: entre 26.000 € y 40.000 € brutos/año según experiencia.</p>\n<p>¿Con qué compite?</p>\n<p>-osTicket: Es más ligero y sencillo de instalar si únicamente se busca un sistema básico de tickets, pero carece de inventario automático nativo, CMDB, gestión de contratos, licencias y ciclo de vida de activos que sí ofrece GLPI de serie.</p>\n<p>-Odoo Helpdesk / IT: Resulta muy útil en empresas que ya usan el ERP Odoo para facturación o ventas, pero su módulo avanzado de soporte requiere suscripción Enterprise de pago, frente a la gratuidad total de GLPI.</p>\n<p>-Jira Service Management / ServiceNow: Son referentes en grandes corporaciones con flujos DevOps complejos, pero tienen un coste elevado por agente y mes y alojan los datos en la nube del proveedor, mientras que GLPI garantiza control total en infraestructura propia on-premise y cero costes de licencias.</p>\n<p>¿Está viva la tecnología?</p>\n<p>-Frecuencia de versiones y última versión: GLPI mantiene un ciclo de lanzamientos anuales muy activo impulsado por la empresa francesa Teclib' en su repositorio oficial de GitHub (github.com -Consultado en noviembre de 2026). La rama GLPI 11 lanzada en octubre de 2025 cuenta con soporte comunitario activo hasta octubre de 2027, tiene versiones de mantenimiento 11.0.x, conviviendo con el reciente lanzamiento de la rama 12.0 en octubre de 2026.</p>\n<p>-Comunidad: Su repositorio oficial en GitHub supera las 4.000 estrellas, cuenta con cientos de colaboradores activos, traducción a más de 60 idiomas y un catálogo, Marketplace, con decenas de plugins mantenidos por la comunidad y socios oficiales.</p>\n<p>¿Qué formación existe?</p>\n<p>-Certificaciones y cursos oficiales: A través de GLPI Training de Teclib' (glpi-project.org - Consultado en noviembre de 2026), existen cursos oficiales presenciales y online, GLPI Administration, GLPI Plugins y GLPI Foundation para partners, con exámenes de certificación que acreditan el dominio técnico de la herramienta.</p>\n<p>Conclusión</p>\n<p>Recomendamos a la empresa incorporar GLPI 11 a su catálogo de servicios. Es una solución madura, 100 % libre, sin costes de licencia ni límite de activos, con soporte activo hasta finales de 2027 y una alta demanda en pymes, centros educativos y administraciones que buscan aplicar buenas prácticas ITIL manteniendo el control total sobre sus datos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx3o3n2e-huv0z0erh</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2 Análisis técnico y arquitectura</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2 Análisis técnico y arquitectura</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx3o3n2e-huv0z0erh</odePageId>
+      <odeBlockId>block-mx3o3u0t-7tey86y51</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx3o3n2e-huv0z0erh</odePageId>
+          <odeBlockId>block-mx3o3u0t-7tey86y51</odeBlockId>
+          <odeIdeviceId>idevice-1796067315388-44mcrtweu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>¿Qué es GLPI y para qué sirve?</p>
+<p>GLPI (Gestionnaire Libre de Parc Informatique) es una plataforma web de código abierto diseñada para la Gestión de Servicios de TI (ITSM) y la Gestión de Activos de TI (ITAM). Permite a las organizaciones centralizar en un único panel el inventario automático de hardware y software mediante agentes instalados en los equipos, la gestión de incidencias y peticiones de soporte Helpdesk con acuerdos de nivel de servicio o SLA, el control de contratos, licencias, proveedores y una base de conocimiento interna.</p>
+<p>¿Para qué lo usan las empresas?</p>
+<p>- Centralizar el soporte técnico (recepción, clasificación, asignación y resolución de incidencias y peticiones).</p>
+<p>- Mantener un inventario actualizado en tiempo real de ordenadores, servidores, impresoras y dispositivos de red sin auditorías manuales.</p>
+<p>- Cumplir con el marco de buenas prácticas ITIL gestión de incidencias, problemas, cambios y catálogo de servicios.</p>
+<p>- Controlar el ciclo de vida financiero y contractual de los equipos y licencias de software.</p>
+<p>Licencia</p>
+<p>GLPI es software libre distribuido bajo licencia GNU General Public License GPLv2 / GPLv3. Esto permite instalarlo, utilizarlo, auditar su código fuente y adaptarlo de forma totalmente gratuita y sin límites de usuarios o activos inventariados.</p>
+<p>Alternativas principales</p>
+<p>- osTicket (GPLv2): Alternativa libre muy ligera enfocada únicamente en la gestión básica de tickets, pero sin inventario automático (CMDB) ni gestión contractual nativa.</p>
+<p>- Odoo Helpdesk (Open Core / Enterprise): Integrado en un ERP completo; requiere licencia comercial para desbloquear funciones avanzadas de soporte.</p>
+<p>- Jira Service Management / ServiceNow (Comercial SaaS): Soluciones propietarias de pago por agente orientadas a grandes corporaciones, frente al control total en servidor propio on-premise y coste cero de licencias de GLPI.</p>
+<p>Requisitos técnicos (GLPI 11)</p>
+<p>- Sistema Operativo: Servidor Linux (Ubuntu Server / Debian) dentro de la infraestructura virtualizada (Proxmox) con 2 GB de memoria RAM.</p>
+<p>- Servidor Web: Apache 2.4 con el módulo mod_rewrite activado y el parámetro DocumentRoot apuntando obligatoriamente al directorio public/ de GLPI.</p>
+<p>- PHP: Versión 8.2 o superior (en nuestro despliegue utilizamos PHP 8.4) con las extensiones obligatorias bcmath, ctype, curl, dom, fileinfo, gd, iconv, intl, json, mbstring, mysqli, openssl, session, simplexml, xmlreader, xmlwriter y zlib.</p>
+<p>- Base de Datos: MySQL 8.0 o superior, con las tablas de zonas horarias (timezones) importadas y permiso SELECT concedido al usuario de GLPI sobre mysql.time_zone_name.</p>
+<p>- Seguridad: Acceso cifrado mediante HTTPS (TLS) en el dominio virtual glpi.grupo6.test.</p>
+<p>Arquitectura del sistema</p>
+<p>Nuestra implantación sigue una arquitectura web clásica de tres capas sobre pila LAMP (Linux, Apache, MySQL, PHP), conectada a los servidores de WordPress y Moodle de la Academia Julio Verne mediante agentes de inventario y expuesta de forma segura a Internet para demostraciones mediante un túnel cifrado de Cloudflare.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796067315388-44mcrtweu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>¿Qué es GLPI y para qué sirve?</p>\n<p>GLPI (Gestionnaire Libre de Parc Informatique) es una plataforma web de código abierto diseñada para la Gestión de Servicios de TI (ITSM) y la Gestión de Activos de TI (ITAM). Permite a las organizaciones centralizar en un único panel el inventario automático de hardware y software mediante agentes instalados en los equipos, la gestión de incidencias y peticiones de soporte Helpdesk con acuerdos de nivel de servicio o SLA, el control de contratos, licencias, proveedores y una base de conocimiento interna.</p>\n<p>¿Para qué lo usan las empresas?</p>\n<p>- Centralizar el soporte técnico (recepción, clasificación, asignación y resolución de incidencias y peticiones).</p>\n<p>- Mantener un inventario actualizado en tiempo real de ordenadores, servidores, impresoras y dispositivos de red sin auditorías manuales.</p>\n<p>- Cumplir con el marco de buenas prácticas ITIL gestión de incidencias, problemas, cambios y catálogo de servicios.</p>\n<p>- Controlar el ciclo de vida financiero y contractual de los equipos y licencias de software.</p>\n<p>Licencia</p>\n<p>GLPI es software libre distribuido bajo licencia GNU General Public License GPLv2 / GPLv3. Esto permite instalarlo, utilizarlo, auditar su código fuente y adaptarlo de forma totalmente gratuita y sin límites de usuarios o activos inventariados.</p>\n<p>Alternativas principales</p>\n<p>- osTicket (GPLv2): Alternativa libre muy ligera enfocada únicamente en la gestión básica de tickets, pero sin inventario automático (CMDB) ni gestión contractual nativa.</p>\n<p>- Odoo Helpdesk (Open Core / Enterprise): Integrado en un ERP completo; requiere licencia comercial para desbloquear funciones avanzadas de soporte.</p>\n<p>- Jira Service Management / ServiceNow (Comercial SaaS): Soluciones propietarias de pago por agente orientadas a grandes corporaciones, frente al control total en servidor propio on-premise y coste cero de licencias de GLPI.</p>\n<p>Requisitos técnicos (GLPI 11)</p>\n<p>- Sistema Operativo: Servidor Linux (Ubuntu Server / Debian) dentro de la infraestructura virtualizada (Proxmox) con 2 GB de memoria RAM.</p>\n<p>- Servidor Web: Apache 2.4 con el módulo mod_rewrite activado y el parámetro DocumentRoot apuntando obligatoriamente al directorio public/ de GLPI.</p>\n<p>- PHP: Versión 8.2 o superior (en nuestro despliegue utilizamos PHP 8.4) con las extensiones obligatorias bcmath, ctype, curl, dom, fileinfo, gd, iconv, intl, json, mbstring, mysqli, openssl, session, simplexml, xmlreader, xmlwriter y zlib.</p>\n<p>- Base de Datos: MySQL 8.0 o superior, con las tablas de zonas horarias (timezones) importadas y permiso SELECT concedido al usuario de GLPI sobre mysql.time_zone_name.</p>\n<p>- Seguridad: Acceso cifrado mediante HTTPS (TLS) en el dominio virtual glpi.grupo6.test.</p>\n<p>Arquitectura del sistema</p>\n<p>Nuestra implantación sigue una arquitectura web clásica de tres capas sobre pila LAMP (Linux, Apache, MySQL, PHP), conectada a los servidores de WordPress y Moodle de la Academia Julio Verne mediante agentes de inventario y expuesta de forma segura a Internet para demostraciones mediante un túnel cifrado de Cloudflare.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx3o6yja-irj48cw64</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3 Guía de instalación y seguridad</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3 Guía de instalación y seguridad</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx3o6yja-irj48cw64</odePageId>
+      <odeBlockId>block-mx3o71gg-pxqriw96e</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx3o6yja-irj48cw64</odePageId>
+          <odeBlockId>block-mx3o71gg-pxqriw96e</odeBlockId>
+          <odeIdeviceId>idevice-1796067464991-4aug58j8c</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>1. Preparación de la pila LAMP y dependencias</p>
+<p>Partiendo de nuestra máquina virtual del Grupo 6 con Ubuntu Server, instalamos el servidor web Apache, el gestor de bases de datos MySQL 8.0, PHP 8.4 y todas las extensiones requeridas por GLPI 11 (bcmath, mbstring, openssl, intl, gd, curl, xml, mysqli, zip).</p>
+<p>2. Configuración de la base de datos y zonas horarias</p>
+<p>Creamos una base de datos exclusiva llamada glpi con codificación utf8mb4 y un usuario dedicado (glpi_user) con privilegios limitados únicamente a dicha base de datos (principio de mínimo privilegio). Además, cargamos las zonas horarias del sistema en MySQL (mysql_tzinfo_to_sql) y otorgamos permiso de lectura (SELECT) sobre mysql.time_zone_name al usuario de GLPI.</p>
+<p>3. Descarga, permisos y VirtualHost en Apache</p>
+<p>Descargamos la versión oficial de GLPI 11 desde el repositorio oficial de GitHub y la descomprimimos en /var/www/glpi. Asignamos la propiedad de los archivos al usuario del servidor web (www-data) con permisos estrictos.</p>
+<p>Siguiendo la documentación oficial de seguridad de GLPI 11, configuramos el VirtualHost de Apache para el dominio glpi.grupo6.test haciendo que el DocumentRoot apunte directamente al subdirectorio /var/www/glpi/public, evitando así exponer archivos internos de configuración o datos. Asimismo, habilitamos el módulo SSL y configuramos HTTPS.</p>
+<p>4. Asistente de instalación web y medidas de seguridad</p>
+<p>Accedemos vía navegador a https://grupo6.test para completar el asistente gráfico:</p>
+<p>- Selección de idioma (Español) y aceptación de la licencia GPL.</p>
+<p>- Comprobación de requisitos del entorno (todos los controles en verde).</p>
+<p>- Conexión e inicialización de la base de datos glpi.</p>
+<p>Una vez finalizada la instalación, aplicamos las medidas de seguridad obligatorias:</p>
+<p>1. Eliminación completa del directorio /var/www/glpi/install para impedir reinstalaciones no autorizadas</p>
+<p>2. Cambio inmediato de las contraseñas por defecto de los usuarios predeterminados (glpi, tech, post-only, normal)</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796067464991-4aug58j8c","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>1. Preparación de la pila LAMP y dependencias</p>\n<p>Partiendo de nuestra máquina virtual del Grupo 6 con Ubuntu Server, instalamos el servidor web Apache, el gestor de bases de datos MySQL 8.0, PHP 8.4 y todas las extensiones requeridas por GLPI 11 (bcmath, mbstring, openssl, intl, gd, curl, xml, mysqli, zip).</p>\n<p>2. Configuración de la base de datos y zonas horarias</p>\n<p>Creamos una base de datos exclusiva llamada glpi con codificación utf8mb4 y un usuario dedicado (glpi_user) con privilegios limitados únicamente a dicha base de datos (principio de mínimo privilegio). Además, cargamos las zonas horarias del sistema en MySQL (mysql_tzinfo_to_sql) y otorgamos permiso de lectura (SELECT) sobre mysql.time_zone_name al usuario de GLPI.</p>\n<p>3. Descarga, permisos y VirtualHost en Apache</p>\n<p>Descargamos la versión oficial de GLPI 11 desde el repositorio oficial de GitHub y la descomprimimos en /var/www/glpi. Asignamos la propiedad de los archivos al usuario del servidor web (www-data) con permisos estrictos.</p>\n<p>Siguiendo la documentación oficial de seguridad de GLPI 11, configuramos el VirtualHost de Apache para el dominio glpi.grupo6.test haciendo que el DocumentRoot apunte directamente al subdirectorio /var/www/glpi/public, evitando así exponer archivos internos de configuración o datos. Asimismo, habilitamos el módulo SSL y configuramos HTTPS.</p>\n<p>4. Asistente de instalación web y medidas de seguridad</p>\n<p>Accedemos vía navegador a https://grupo6.test para completar el asistente gráfico:</p>\n<p>- Selección de idioma (Español) y aceptación de la licencia GPL.</p>\n<p>- Comprobación de requisitos del entorno (todos los controles en verde).</p>\n<p>- Conexión e inicialización de la base de datos glpi.</p>\n<p>Una vez finalizada la instalación, aplicamos las medidas de seguridad obligatorias:</p>\n<p>1. Eliminación completa del directorio /var/www/glpi/install para impedir reinstalaciones no autorizadas</p>\n<p>2. Cambio inmediato de las contraseñas por defecto de los usuarios predeterminados (glpi, tech, post-only, normal)</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx3oet6p-nweqjrmta</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4 Caso práctico: Academia Julio Verne</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4 Caso práctico: Academia Julio Verne</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx3oet6p-nweqjrmta</odePageId>
+      <odeBlockId>block-mx3oevhb-l0cgcj812</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx3oet6p-nweqjrmta</odePageId>
+          <odeBlockId>block-mx3oevhb-l0cgcj812</odeBlockId>
+          <odeIdeviceId>idevice-1796067830494-nu63ujyz4</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>1. Creación de la entidad e identificación del grupo</p>
+<p>Dentro de Administración -&gt; Entidades, creamos la estructura organizativa para la Academia Julio Verne y configuramos nuestro identificador de grupo en el sistema como prueba de autoría.</p>
+<p>2. Inventario automático con GLPI Agent (Integración con WordPress y Moodle)</p>
+<p>Para mantener inventariada la infraestructura real de la academia, instalamos y configuramos GLPI Agent en las máquinas virtuales donde se alojan el portal WordPress y el aula virtual Moodle del centro, apuntando al servidor https://grupo6.test. Tras ejecutar el inventario, ambos servidores aparecen registrados automáticamente en Activos -&gt; Ordenadores con todo su detalle de hardware, sistema operativo y red.</p>
+<p>3. Gestión de usuarios, perfiles y catálogo de servicios</p>
+<p>- Perfiles y usuarios: Configuramos usuarios ficticios asignados a dos perfiles diferenciados: Técnico (con permisos de gestión, asignación y resolución de tickets) y Usuario final / Self-Service (restringido únicamente a crear y consultar el estado de sus propias peticiones).</p>
+<p>- Catálogo de servicios: Definimos las categorías de incidencias adaptadas a la academia: Web (WordPress), Aula virtual (Moodle) y Correo electrónico.</p>
+<p>- Formulario integrado para el alumnado: Utilizamos el motor de formularios nativo de GLPI 11 para publicar un formulario accesible al alumnado donde pueden reportar problemas de acceso o fallos en los servicios de la academia.</p>
+<p>- Regla de asignación automática: Creamos una regla de negocio en Administración -&gt; Reglas que asigna automáticamente al técnico responsable todas las incidencias cuya categoría pertenezca a Aula virtual o Web.</p>
+<p>4. Ciclo completo de incidencias, plugin e informes</p>
+<p>Se han tramitado cinco incidencias reales simuladas sobre los servicios de WordPress y Moodle de la Academia Julio Verne (por ejemplo: caída temporal del servicio web, error de matriculación en Moodle, actualización de plugin, etc.), documentando su asignación, seguimiento técnico y solución cerrada.</p>
+<p>Además, se ha instalado e integrado un plugin desde el catálogo oficial (Marketplace) y se han generado los informes estadísticos de resolución de incidencias en Soporte -&gt; Estadísticas.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796067830494-nu63ujyz4","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>1. Creación de la entidad e identificación del grupo</p>\n<p>Dentro de Administración -&gt; Entidades, creamos la estructura organizativa para la Academia Julio Verne y configuramos nuestro identificador de grupo en el sistema como prueba de autoría.</p>\n<p>2. Inventario automático con GLPI Agent (Integración con WordPress y Moodle)</p>\n<p>Para mantener inventariada la infraestructura real de la academia, instalamos y configuramos GLPI Agent en las máquinas virtuales donde se alojan el portal WordPress y el aula virtual Moodle del centro, apuntando al servidor https://grupo6.test. Tras ejecutar el inventario, ambos servidores aparecen registrados automáticamente en Activos -&gt; Ordenadores con todo su detalle de hardware, sistema operativo y red.</p>\n<p>3. Gestión de usuarios, perfiles y catálogo de servicios</p>\n<p>- Perfiles y usuarios: Configuramos usuarios ficticios asignados a dos perfiles diferenciados: Técnico (con permisos de gestión, asignación y resolución de tickets) y Usuario final / Self-Service (restringido únicamente a crear y consultar el estado de sus propias peticiones).</p>\n<p>- Catálogo de servicios: Definimos las categorías de incidencias adaptadas a la academia: Web (WordPress), Aula virtual (Moodle) y Correo electrónico.</p>\n<p>- Formulario integrado para el alumnado: Utilizamos el motor de formularios nativo de GLPI 11 para publicar un formulario accesible al alumnado donde pueden reportar problemas de acceso o fallos en los servicios de la academia.</p>\n<p>- Regla de asignación automática: Creamos una regla de negocio en Administración -&gt; Reglas que asigna automáticamente al técnico responsable todas las incidencias cuya categoría pertenezca a Aula virtual o Web.</p>\n<p>4. Ciclo completo de incidencias, plugin e informes</p>\n<p>Se han tramitado cinco incidencias reales simuladas sobre los servicios de WordPress y Moodle de la Academia Julio Verne (por ejemplo: caída temporal del servicio web, error de matriculación en Moodle, actualización de plugin, etc.), documentando su asignación, seguimiento técnico y solución cerrada.</p>\n<p>Además, se ha instalado e integrado un plugin desde el catálogo oficial (Marketplace) y se han generado los informes estadísticos de resolución de incidencias en Soporte -&gt; Estadísticas.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx3ogaqb-cndt1109r</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5 Copia de seguridad y restauración</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5 Copia de seguridad y restauración</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx3ogaqb-cndt1109r</odePageId>
+      <odeBlockId>block-mx3ogcf6-x9dpyhz0y</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx3ogaqb-cndt1109r</odePageId>
+          <odeBlockId>block-mx3ogcf6-x9dpyhz0y</odeBlockId>
+          <odeIdeviceId>idevice-1796067899106-y3aa9zeis</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>1. Elementos críticos a respaldar en GLPI 11</p>
+<p><br />Para garantizar la recuperación completa ante fallos de la aplicación GLPI sin pérdida de información, es imprescindible respaldar de forma sincronizada dos bloques:</p>
+<p><br />- La base de datos MySQL (glpi): Contiene todo el inventario, usuarios, configuraciones de reglas, históricos de tickets y relaciones.</p>
+<p><br />- Los directorios de datos y configuración en disco:</p>
+<p><br /> - /var/www/glpi/config: Archivos de configuración (config_db.php) y clave de cifrado (glpicrypt.key).</p>
+<p><br /> - /var/www/glpi/files: Documentos adjuntos a las incidencias, logs, sesiones y volcados internos.</p>
+<p><br /> - /var/www/glpi/marketplace: Plugins instalados desde el catálogo oficial.</p>
+<p><br />2. Procedimiento de copia de seguridad</p>
+<p><br />Se realiza un volcado lógico de la base de datos mediante mysqldump y se empaquetan los directorios críticos junto con el volcado en un archivo comprimido .tar.gz fechado:<br />bash</p>
+<p><br /># 1. Volcado de la base de datos</p>
+<p><br />mysqldump -u glpi_user -p glpi &gt; /backups/glpi_db_$(date +%F).sql</p>
+<p><br /># 2. Empaquetado de archivos críticos y base de datos</p>
+<p><br />tar -czvf /backups/backup_completo_glpi_$(date +%F).tar.gz \<br />  /backups/glpi_db_$(date +%F).sql \<br />  /var/www/glpi/config \<br />  /var/www/glpi/files \<br />  /var/www/glpi/marketplace</p>
+<p><br />3. Prueba de restauración</p>
+<p><br />Para verificar la validez del respaldo, se simula una pérdida de datos eliminando registros de prueba/reinstalando sobre un entorno limpio y ejecutando el proceso inverso:<br />bash</p>
+<p><br /># 1. Descomprimir el paquete de respaldo</p>
+<p><br />tar -xzvf /backups/backup_completo_glpi_FECHA.tar.gz -C /</p>
+<p><br /># 2. Restaurar la base de datos</p>
+<p><br />mysql -u glpi_user -p glpi &lt; /backups/glpi_db_FECHA.sql</p>
+<p><br /># 3. Asegurar permisos del servidor web</p>
+<p><br />chown -R www-data:www-data /var/www/glpi/config /var/www/glpi/files /var/www/glpi/marketplace</p>
+<p><br />Tras recargar el navegador, se comprueba que todos los activos inventariados, incidencias, usuarios y configuraciones de la Academia Julio Verne vuelven a estar operativos.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796067899106-y3aa9zeis","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>1. Elementos críticos a respaldar en GLPI 11</p>\n<p><br />Para garantizar la recuperación completa ante fallos de la aplicación GLPI sin pérdida de información, es imprescindible respaldar de forma sincronizada dos bloques:</p>\n<p><br />- La base de datos MySQL (glpi): Contiene todo el inventario, usuarios, configuraciones de reglas, históricos de tickets y relaciones.</p>\n<p><br />- Los directorios de datos y configuración en disco:</p>\n<p><br /> - /var/www/glpi/config: Archivos de configuración (config_db.php) y clave de cifrado (glpicrypt.key).</p>\n<p><br /> - /var/www/glpi/files: Documentos adjuntos a las incidencias, logs, sesiones y volcados internos.</p>\n<p><br /> - /var/www/glpi/marketplace: Plugins instalados desde el catálogo oficial.</p>\n<p><br />2. Procedimiento de copia de seguridad</p>\n<p><br />Se realiza un volcado lógico de la base de datos mediante mysqldump y se empaquetan los directorios críticos junto con el volcado en un archivo comprimido .tar.gz fechado:<br />bash</p>\n<p><br /># 1. Volcado de la base de datos</p>\n<p><br />mysqldump -u glpi_user -p glpi &gt; /backups/glpi_db_$(date +%F).sql</p>\n<p><br /># 2. Empaquetado de archivos críticos y base de datos</p>\n<p><br />tar -czvf /backups/backup_completo_glpi_$(date +%F).tar.gz \\<br />  /backups/glpi_db_$(date +%F).sql \\<br />  /var/www/glpi/config \\<br />  /var/www/glpi/files \\<br />  /var/www/glpi/marketplace</p>\n<p><br />3. Prueba de restauración</p>\n<p><br />Para verificar la validez del respaldo, se simula una pérdida de datos eliminando registros de prueba/reinstalando sobre un entorno limpio y ejecutando el proceso inverso:<br />bash</p>\n<p><br /># 1. Descomprimir el paquete de respaldo</p>\n<p><br />tar -xzvf /backups/backup_completo_glpi_FECHA.tar.gz -C /</p>\n<p><br /># 2. Restaurar la base de datos</p>\n<p><br />mysql -u glpi_user -p glpi &lt; /backups/glpi_db_FECHA.sql</p>\n<p><br /># 3. Asegurar permisos del servidor web</p>\n<p><br />chown -R www-data:www-data /var/www/glpi/config /var/www/glpi/files /var/www/glpi/marketplace</p>\n<p><br />Tras recargar el navegador, se comprueba que todos los activos inventariados, incidencias, usuarios y configuraciones de la Academia Julio Verne vuelven a estar operativos.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx3okdux-j88lnr5lb</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6 Publicación y acceso externo mediante Cloudfare</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6 Publicación y acceso externo mediante Cloudfare</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx3okdux-j88lnr5lb</odePageId>
+      <odeBlockId>block-mx3okgl6-um7zzs4e6</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx3okdux-j88lnr5lb</odePageId>
+          <odeBlockId>block-mx3okgl6-um7zzs4e6</odeBlockId>
+          <odeIdeviceId>idevice-1796068091129-yjbe49fur</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>1. Publicación del material formativo</p>
+<p><br />Este curso creado con eXeLearning se ha publicado por partida doble para cubrir tanto el seguimiento académico como la difusión abierta:</p>
+<p><br />- En Moodle (Formato SCORM 1.2 / 2004): Exportado como paquete SCORM para permitir el registro de calificaciones del cuestionario final en el libro de notas del aula virtual.</p>
+<p><br />- En Internet (Sitio Web Estático en Netlify / Vercel): Exportado como sitio web HTML5 responsivo y desplegado en la nube mediante integración continua para su consulta pública desde cualquier dispositivo.</p>
+<p><br />2. Demostración en Internet mediante Túnel de Cloudflare (cloudflared)</p>
+<p><br />Para exponer de forma segura nuestro servidor local glpi.grupo6.test a Internet durante la defensa sin necesidad de abrir puertos en el cortafuegos del centro ni disponer de IP pública fija, utilizamos Cloudflare Tunnel (cloudflared).</p>
+<p><br />Análisis de viabilidad y configuración técnica en GLPI 11:</p>
+<p><br />- ¿Es viable? Sí, es totalmente viable mediante un túnel rápido (Quick Tunnel) o un túnel autenticado, aunque requiere contemplar dos detalles técnicos importantes de GLPI:</p>
+<p><br /> 1. Certificado autofirmado local: Como nuestro Apache escucha en HTTPS local (https://grupo6.test) con un certificado autofirmado, cloudflared rechazaría la conexión por defecto a menos que se añada el parámetro --no-tls-verify (o se apunte al puerto HTTP interno si está habilitado).</p>
+<p><br /> 2. Cabeceras de Proxy Inverso y Cookies de Sesión: GLPI valida el origen de la petición (Host y X-Forwarded-Proto). Al pasar por el túnel de Cloudflare (*.trycloudflare.com), debemos indicar la cabecera --http-host-header glpi.grupo6.test para que Apache enrute la petición al VirtualHost correcto y GLPI no bloquee las cookies de sesión ni genere bucles de redirección.</p>
+<p><br />Comando utilizado para levantar el túnel:</p>
+<p><br />bash</p>
+<p><br />cloudflared tunnel --url https://127.0.0.1:443 --http-host-header glpi.grupo6.test --no-tls-verify<br />Usa el código con precaución.</p>
+<p><br />Nota sobre autoría, licencias y uso de Inteligencia Artificial:</p>
+<p><br />- Todo el contenido de este curso se distribuye bajo licencia Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>
+<p><br />- Los nombres de usuarios, correos e incidencias mostrados son ficticios.</p>
+<p><br />- Para la elaboración de este proyecto se ha utilizado asistencia de Inteligencia Artificial como herramienta de apoyo para estructurar el guion del curso, redactar plantillas de documentación y verificar la sintaxis de comandos, siendo todo el código y configuración probados y validados por los miembros del Grupo 6 en su máquina virtual.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1796068091129-yjbe49fur","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>1. Publicación del material formativo</p>\n<p><br />Este curso creado con eXeLearning se ha publicado por partida doble para cubrir tanto el seguimiento académico como la difusión abierta:</p>\n<p><br />- En Moodle (Formato SCORM 1.2 / 2004): Exportado como paquete SCORM para permitir el registro de calificaciones del cuestionario final en el libro de notas del aula virtual.</p>\n<p><br />- En Internet (Sitio Web Estático en Netlify / Vercel): Exportado como sitio web HTML5 responsivo y desplegado en la nube mediante integración continua para su consulta pública desde cualquier dispositivo.</p>\n<p><br />2. Demostración en Internet mediante Túnel de Cloudflare (cloudflared)</p>\n<p><br />Para exponer de forma segura nuestro servidor local glpi.grupo6.test a Internet durante la defensa sin necesidad de abrir puertos en el cortafuegos del centro ni disponer de IP pública fija, utilizamos Cloudflare Tunnel (cloudflared).</p>\n<p><br />Análisis de viabilidad y configuración técnica en GLPI 11:</p>\n<p><br />- ¿Es viable? Sí, es totalmente viable mediante un túnel rápido (Quick Tunnel) o un túnel autenticado, aunque requiere contemplar dos detalles técnicos importantes de GLPI:</p>\n<p><br /> 1. Certificado autofirmado local: Como nuestro Apache escucha en HTTPS local (https://grupo6.test) con un certificado autofirmado, cloudflared rechazaría la conexión por defecto a menos que se añada el parámetro --no-tls-verify (o se apunte al puerto HTTP interno si está habilitado).</p>\n<p><br /> 2. Cabeceras de Proxy Inverso y Cookies de Sesión: GLPI valida el origen de la petición (Host y X-Forwarded-Proto). Al pasar por el túnel de Cloudflare (*.trycloudflare.com), debemos indicar la cabecera --http-host-header glpi.grupo6.test para que Apache enrute la petición al VirtualHost correcto y GLPI no bloquee las cookies de sesión ni genere bucles de redirección.</p>\n<p><br />Comando utilizado para levantar el túnel:</p>\n<p><br />bash</p>\n<p><br />cloudflared tunnel --url https://127.0.0.1:443 --http-host-header glpi.grupo6.test --no-tls-verify<br />Usa el código con precaución.</p>\n<p><br />Nota sobre autoría, licencias y uso de Inteligencia Artificial:</p>\n<p><br />- Todo el contenido de este curso se distribuye bajo licencia Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>\n<p><br />- Los nombres de usuarios, correos e incidencias mostrados son ficticios.</p>\n<p><br />- Para la elaboración de este proyecto se ha utilizado asistencia de Inteligencia Artificial como herramienta de apoyo para estructurar el guion del curso, redactar plantillas de documentación y verificar la sintaxis de comandos, siendo todo el código y configuración probados y validados por los miembros del Grupo 6 en su máquina virtual.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mx3omptx-syue5qf8z</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7 Autoevaluación y test final</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7 Autoevaluación y test final</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mx3omptx-syue5qf8z</odePageId>
+      <odeBlockId>block-mx3orc71-tcir0pku2</odeBlockId>
+      <blockName>Completa</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx3omptx-syue5qf8z</odePageId>
+          <odeBlockId>block-mx3orc71-tcir0pku2</odeBlockId>
+          <odeIdeviceId>idevice-1796068412028-on7fgw52y</odeIdeviceId>
+          <odeIdeviceTypeName>complete</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="completa-IDevice"><div class="game-evaluation-ids js-hidden" data-id="idevice-1796068412028-on7fgw52y" data-evaluationb="false" data-evaluationid="5f825636-b40d-45b6-ae34-79d3c3032759"></div><div class="completa-feedback-game"></div><div class="completa-instructions"><p>Lee el texto y completa las palabras que faltan.</p></div><div class="completa-DataGame js-hidden">%E9%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%AE%E2%AC%DE%F7%F7%B2%F7%FE%B2%E6%F7%EA%E6%FD%B2%EB%B2%F1%FD%FF%E2%FE%F7%E6%F3%B2%FE%F3%E1%B2%E2%F3%FE%F3%F0%E0%F3%E1%B2%E3%E7%F7%B2%F4%F3%FE%E6%F3%FC%BC%AE%BD%E2%AC%B0%BE%B0%E6%F7%EA%E6%C6%F7%EA%E6%B0%A8%B0%B7%A1%D1%E2%B7%A1%D7%D5%DE%C2%DB%B7%A0%A2%A3%A3%B7%A0%A2%F7%E1%B7%A0%A2%E7%FC%F3%B7%A0%A2%E1%FD%FE%E7%F1%FB%B7%D4%A1%FC%B7%A0%A2%FE%FB%F0%E0%F7%B7%A0%A2%F6%F7%B7%A0%A2%F5%F7%E1%E6%FB%B7%D4%A1%FC%B7%A0%A2%F6%F7%B7%A0%A2%E1%F7%E0%E4%FB%F1%FB%FD%E1%B7%A0%A2%F6%F7%B7%A0%A2%C6%DB%B7%A0%A2%F6%FB%E1%E6%E0%FB%F0%E7%FB%F6%F3%B7%A0%A2%F0%F3%F8%FD%B7%A0%A2%FE%FB%F1%F7%FC%F1%FB%F3%B7%A0%A2%D2%D2%D5%C2%DE%D2%D2%BC%B7%A0%A2%C2%F3%E0%F3%B7%A0%A2%F1%E7%FF%E2%FE%FB%E0%B7%A0%A2%F1%FD%FC%B7%A0%A2%E1%E7%E1%B7%A0%A2%E0%F7%E3%E7%FB%E1%FB%E6%FD%E1%B7%A0%A2%F6%F7%B7%A0%A2%E1%F7%F5%E7%E0%FB%F6%F3%F6%B7%A0%A2%F7%FC%B7%A0%A2%F7%FE%B7%A0%A2%E1%F7%E0%E4%FB%F6%FD%E0%B7%A0%A2%E5%F7%F0%B7%A0%A2%D3%E2%F3%F1%FA%F7%B7%A0%D1%B7%A0%A2%F7%FE%B7%A0%A2%E2%F3%E0%B7%D7%A3%FF%F7%E6%E0%FD%B7%A0%A2%D6%FD%F1%E7%FF%F7%FC%E6%C0%FD%FD%E6%B7%A0%A2%F6%F7%FE%B7%A0%A2%C4%FB%E0%E6%E7%F3%FE%DA%FD%E1%E6%B7%A0%A2%F6%F7%F0%F7%B7%A0%A2%F3%E2%E7%FC%E6%F3%E0%B7%A0%A2%FD%F0%FE%FB%F5%F3%E6%FD%E0%FB%F3%FF%F7%FC%E6%F7%B7%A0%A2%F3%FE%B7%A0%A2%E1%E7%F0%F6%FB%E0%F7%F1%E6%FD%E0%FB%FD%B7%A0%A2%D2%D2%E2%E7%F0%FE%FB%F1%D2%D2%BC%B7%A0%A2%D3%F6%F7%FF%B7%D7%A3%E1%B7%A0%D1%B7%A0%A2%E6%E0%F3%E1%B7%A0%A2%F1%FD%FF%E2%FE%F7%E6%F3%E0%B7%A0%A2%F7%FE%B7%A0%A2%F3%E1%FB%E1%E6%F7%FC%E6%F7%B7%A0%A2%E5%F7%F0%B7%A0%A2%F6%F7%B7%A0%A2%FB%FC%E1%E6%F3%FE%F3%F1%FB%B7%D4%A1%FC%B7%A0%D1%B7%A0%A2%F7%E1%B7%A0%A2%FB%FF%E2%E0%F7%E1%F1%FB%FC%F6%FB%F0%FE%F7%B7%A0%A2%F7%FE%FB%FF%FB%FC%F3%E0%B7%A0%A2%F7%FE%B7%A0%A2%F6%FB%E0%F7%F1%E6%FD%E0%FB%FD%B7%A0%A2%D2%D2%FB%FC%E1%E6%F3%FE%FE%D2%D2%B7%A0%A2%EB%B7%A0%A2%F1%F3%E0%F5%F3%E0%B7%A0%A2%FE%F3%E1%B7%A0%A2%E6%F3%F0%FE%F3%E1%B7%A0%A2%F6%F7%B7%A0%A2%E8%FD%FC%F3%E1%B7%A0%A2%FA%FD%E0%F3%E0%FB%F3%E1%B7%A0%A2%F7%FC%B7%A0%A2%DF%EB%C1%C3%DE%B7%A0%A2%E2%F3%E0%F3%B7%A0%A2%F7%E4%FB%E6%F3%E0%B7%A0%A2%F3%F6%E4%F7%E0%E6%F7%FC%F1%FB%F3%E1%B7%A0%A2%F7%FC%B7%A0%A2%F7%FE%B7%A0%A2%E1%FB%E1%E6%F7%FF%F3%BC%B7%A1%D1%BD%E2%B7%A1%D7%B0%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%F1%F3%E1%F7%C1%F7%FC%E1%FB%E6%FB%E4%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%F4%F7%F7%F6%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D4%D0%B0%A8%A3%A2%A2%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A3%BE%B0%F7%E1%E6%E0%FB%F1%E6%D1%FA%F7%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E5%FD%E0%F6%E1%C1%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E6%FB%FF%F7%B0%A8%A3%A2%BE%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E5%FD%E0%F6%E1%D7%E0%E0%FD%E0%E1%B0%A8%B0%B0%BE%B0%F3%E6%E6%F7%FF%E2%E1%DC%E7%FF%F0%F7%E0%B0%A8%A3%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D7%E0%E0%FD%E0%B0%A8%A0%A2%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%E5%FD%E0%F6%E1%DE%FB%FF%FB%E6%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%A7%F4%AA%A0%A7%A4%A1%A4%BF%F0%A6%A2%F6%BF%A6%A7%F0%A4%BF%F3%F7%A1%A6%BF%A5%AB%F6%A1%F1%A1%A2%A1%A0%A5%A7%AB%B0%BE%B0%E2%F3%E1%E1%C1%F1%FD%E0%F7%DF%FD%F6%F7%B0%A8%B0%F5%FE%FD%F0%F3%FE%B0%BE%B0%E2%F3%E1%E1%C1%F1%FD%E0%F7%D1%E7%E1%E6%FD%FF%B0%A8%A7%BE%B0%FA%F3%E1%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E7%E0%FE%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%D0%F3%F1%F9%DB%FF%F3%F5%F7%B0%A8%B0%B0%BE%B0%F4%FD%FC%E6%D1%FD%FE%FD%E0%B0%A8%B0%B1%A2%A2%A2%A2%A2%A2%B0%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%AB%A4%A2%A4%AA%A6%A3%A0%A2%A0%AA%BF%FD%FC%A5%F4%F5%E5%A7%A0%EB%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C0%F7%E2%FE%EB%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%D7%FC%E6%F7%E0%D1%FD%F6%F7%B0%A8%B0%DB%FC%E6%E0%FD%F6%E7%F1%F7%B2%F7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%D1%FD%F6%F7%B0%A8%B0%D7%FE%B2%F1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B2%FC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%DD%E4%F7%E0%B0%A8%B03%D4%FB%FC%B2%F6%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B3%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%E2%FB%E1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F8%E7%F5%F3%E0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%F7%E1%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D3%F1%FB%F7%E0%E6%FD%E1%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%DE%7F%FF%FB%E6%F7%B2%F6%F7%B2%E6%FB%F7%FF%E2%FD%B2%BA%FF%FF%A8%E1%E1%BB%B0%BE%B0%FF%E1%F5%DE%FB%E4%F7%B0%A8%B0%C4%FB%F6%F3%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%F3%FC%E6%F3%FE%FE%F3%B2%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%F3%FE%FB%E0%B2%F6%F7%FE%B2%FF%FD%F6%FD%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%DC%E7%FF%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%D7%EA%F1%F7%FE%F7%FC%E6%F7%B3%B2%EE%B23%D5%F7%FC%FB%F3%FE%B3%B2%EE%B23%DF%E7%EB%B2%F0%FB%F7%FC%B3%B2%EE%B23%C2%F7%E0%F4%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B03%DC%FD%B2%F7%E0%F3%B2%F7%E1%FD%B3%B2%EE%B23%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DE%FD%B2%E1%F7%FC%E6%FB%FF%FD%E1%B3%B2%EE%B23%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%C6%E0%EB%D3%F5%F3%FB%FC%B0%A8%B0%DC%F7%F1%F7%E1%FB%E6%F3%E1%B2%F3%FE%B2%FF%F7%FC%FD%E1%B2%B7%E1%B7%B2%F6%F7%B2%E0%F7%E1%E2%E7%F7%E1%E6%F3%E1%B2%F1%FD%E0%E0%F7%F1%E6%F3%E1%B2%E2%F3%E0%F3%B2%FD%F0%E6%F7%FC%F7%E0%B2%FE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%BC%B2%DB%FC%E6%7B%FC%E6%F3%FE%FD%B2%F6%F7%B2%FC%E7%F7%E4%FD%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%D1%FD%FF%FB%F7%FC%F1%F7%B2%FE%F3%B2%E2%F3%E0%E6%FB%F6%F3%B2%F3%FC%E6%F7%E1%B2%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%BC%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FC%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E2%FD%E0%E3%E7%F7%B2%F7%E1%E6%F3%B2%E2s%F5%FB%FC%F3%B2%FC%FD%B2%F4%FD%E0%FF%F3%B2%E2%F3%E0%E6%F7%B2%B2%F6%F7%B2%E7%FC%B2%E2%F3%E3%E7%F7%E6%F7%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%D3%FC%E1%E5%F7%E0%B0%A8%B0%C0%F7%E1%E2%FD%FC%F6%F7%E0%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B03%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E7%FC%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FD%E0%7F%F3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B2%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E6%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%F1%FD%FF%FD%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F3%B2h%FE%E6%FB%FF%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F5%E7%F3%E0%F6%F3%F6%F3%B2%F7%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%F3%B2%FA%F3%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C2%E7%F7%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B2%F1%E7%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%F7%E0%E0%F3%E0%B0%BE%B0%FF%E1%F5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%B0%C1%FD%FE%E7%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C6%E0%EB%B0%A8%B03%C2%E0%E7%F7%F0%F3%B2%FD%E6%E0%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%D1%FA%F7%F1%F9%B0%A8%B0%D1%FD%FF%E2%E0%FD%F0%F3%E0%B0%BE%B0%FF%E1%F5%D7%FC%F6%C1%F1%FD%E0%F7%B0%A8%B0%DA%F3%E1%B2%E6%F7%FC%FB%F6%FD%B2%B7%E1%B2%F3%F1%FB%F7%E0%E6%FD%E1%B2%EB%B2%B7%F6%B2%F7%E0%E0%FD%E0%F7%E1%BC%B0%BE%B0%FF%E1%F5%D7%FC%F6%C6%FB%FF%F7%B0%A8%B0%D7%FE%B2%E6%FB%F7%FF%E2%FD%B2%FA%F3%B2%F4%FB%FC%F3%FE%FB%E8%F3%F6%FD%BC%B0%BE%B0%FF%E1%F5%D5%F3%FF%F7%D7%FC%F6%B0%A8%B0%DA%F3%E1%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%FD%B2%FE%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%F3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C2%F3%E1%E1%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FF%7F%FC%FB%FF%F3%B2%FC%F7%F1%F7%E1%F3%E0%FB%F3%B2%E2%F3%E0%F3%B2%F3%E2%E0%FD%F0%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%D1%FD%FF%E2%FE%F7%E6%F3%B0%EF%EF</div><div class="completa-text-game js-hidden"><p>GLPI 11 es una solución libre de gestión de servicios de TI distribuida bajo licencia @@GPL@@. Para cumplir con sus requisitos de seguridad en el servidor web Apache, el parámetro DocumentRoot del VirtualHost debe apuntar obligatoriamente al subdirectorio @@public@@. Además, tras completar el asistente web de instalación, es imprescindible eliminar el directorio @@install@@ y cargar las tablas de zonas horarias en MySQL para evitar advertencias en el sistema.</p></div><div class="cmpt-bns js-hidden">Su navegador no es compatible con esta herramienta.</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx3omptx-syue5qf8z</odePageId>
+      <odeBlockId>block-mx3p2815-ci28loygg</odeBlockId>
+      <blockName>Verdadero o falso</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx3omptx-syue5qf8z</odePageId>
+          <odeBlockId>block-mx3p2815-ci28loygg</odeBlockId>
+          <odeIdeviceId>idevice-1796068919849-zeb6nz770</odeIdeviceId>
+          <odeIdeviceTypeName>trueorfalse</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-trueorfalse-container">
+  
+    <div class="game-evaluation-ids js-hidden" data-id="idevice-1796068919849-zeb6nz770" data-evaluationb="false" data-evaluationid=""></div>
+        <div class="TOFP-instructions"><p>Responde todas las preguntas del cuestionario.</p></div>
+        <div class="TOFP-MainContainer" data-instance="idevice-1796068919849-zeb6nz770" id="tofPMainContainer-idevice-1796068919849-zeb6nz770">
+            <div class="TOFP-GameContainer" id="tofPGameContainer-idevice-1796068919849-zeb6nz770">
+                <div class="TOFP-GameScoreBoard TOFP-EHidden">
+                    <div class="TOFP-TimeNumber">
+                        <strong><span class="sr-av">Tiempo por pregunta:</span></strong>
+                        <p id="tofPPTime-idevice-1796068919849-zeb6nz770" class="TOFP-PTime">00:00:</p>
+                    </div>
+                </div>
+                <div class="TOFP-MessgeDiv" id="tofPMessageDiv-idevice-1796068919849-zeb6nz770">
+                    <div class="TOFP-Message" id="tofPMessage-idevice-1796068919849-zeb6nz770"></div>
+                </div>
+                <div class="TOFP-StartGameDiv TOFP-EHidden" id="tofPStartGameDiv-idevice-1796068919849-zeb6nz770">
+                    <button  id="tofPStartGame-idevice-1796068919849-zeb6nz770" type="button" class="btn btn-primary">Pulsa aquí para empezar</button>
+                </div>
+                <div class="TOFP-Multimedia " id="tofPMultimedia-idevice-1796068919849-zeb6nz770">
+                </div>
+                <div class="TOFP-CheckTestDiv TOFP-EHidden" id="tofPCheckTestDiv-idevice-1796068919849-zeb6nz770">
+                    <button id="tofPCheckTest-idevice-1796068919849-zeb6nz770" type="button" class="btn btn-primary">Comprobar</button>
+                    <button id="tofRebootTest-idevice-1796068919849-zeb6nz770" type="button" class="btn btn-primary TOFP-EHidden">¡Prueba otra vez!</button>
+                </div>
+        </div> 
+        </div>
+        <div class="Games-BottonContainer d-flex align-items-center justify-content-end mx-auto p-0 w-100"></div>
+        <div class="TOFP-After"></div>
+        <div class="questionsMedia" style="display:none"></div>
+</div>
+]]></htmlView>
+          <jsonProperties><![CDATA[{"id":"idevice-1796068919849-zeb6nz770","typeGame":"TrueOrFalse","eXeGameInstructions":"<p>Responde todas las preguntas del cuestionario.</p>","eXeIdeviceTextAfter":"","msgs":{"msgStartGame":"Pulsa aquí para empezar","msgTime":"Tiempo por pregunta","msgNoImage":"Pregunta sin imágenes","msgScoreScorm":"La puntuación no se puede guardar porque esta página no forma parte  de un paquete SCORM.","msgEndGameScore":"Comience la partida antes de guardar la puntuación.","msgOnlySaveScore":"¡Solo puede guardar la puntuación una vez!","msgOnlySave":"Solo puede guardar una vez","msgYouScore":"Su puntuación","msgAuthor":"Autoría","msgOnlySaveAuto":"Su puntuación se guardará después de cada pregunta. Solo puede jugar una vez.","msgSaveAuto":"Su puntuación se guardará automáticamente después de cada pregunta.","msgSeveralScore":"Puede guardar la puntuación tantas veces como quiera","msgYouLastScore":"La última puntuación guardada es","msgActityComply":"Ya ha realizado esta actividad.","msgPlaySeveralTimes":"Puede realizar esta actividad cuantas veces quiera","msgUncompletedActivity":"Actividad no completada","msgSuccessfulActivity":"Actividad superada. Puntuación: %s","msgUnsuccessfulActivity":"Actividad no superada. Puntuación: %s","msgPassScore":"Puntuación mínima necesaria para aprobar esta actividad: %s","msgTypeGame":"Verdadero o falso","msgFeedback":"Retroalimentación","msgSuggestion":"Sugerencia","msgSolution":"Solución","msgQuestion":"Pregunta","msgTrue":"Verdadero","msgFalse":"Falso","msgOk":"Correcto","msgKO":"Incorrecto","msgShow":"Mostrar","msgHide":"Ocultar","msgCheck":"Comprobar","msgReboot":"¡Prueba otra vez!","msgScore":"Puntuación","msgWeight":"Peso","msgNext":"Siguiente","msgPrevious":"Anterior","textButtonScorm":"Guardar la puntuación"},"questionsRandom":true,"percentageQuestions":100,"isTest":false,"time":0,"attemptsNumber":1,"questionsGame":[{"question":"<p>GLPI Agent permite inventariar de forma automática el hardware y software de los servidores WordPress y Moodle sin tener que introducir los datos manualmente.</p>","feedback":"<p>La afirmación es verdadera. GLPI Agent recopila la información del sistema y la envía periódicamente al servidor GLPI mediante HTTP/HTTPS</p>","suggestion":"","solution":1},{"question":"<p>Para realizar una copia de seguridad completa de GLPI basta con exportar la base de datos MySQL, ya que los archivos adjuntos y configuraciones se guardan dentro de la propia base de datos.</p>","feedback":"<p>La afirmación es falsa. Además de la base de datos, es obligatorio respaldar los directorios config/, files/ y marketplace/</p>","suggestion":"","solution":0},{"question":"<p>Un usuario con perfil Self-Service (Usuario final) tiene permisos para modificar las reglas de asignación automática y cerrar tickets de otros compañeros.</p>","feedback":"<p>La afirmación es falsa. El perfil Self-Service está restringido únicamente a crear y consultar el estado de sus propias peticiones</p>","suggestion":"","solution":0}],"isScorm":0,"textButtonScorm":"Guardar la puntuación","repeatActivity":true,"weighted":100,"evaluation":false,"evaluationID":"","passScoreMode":"global","passScoreCustom":5,"showSlider":false,"ideviceId":"idevice-1796068919849-zeb6nz770"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mx3omptx-syue5qf8z</odePageId>
+      <odeBlockId>block-mx3pdyqv-eh3dc2aqg</odeBlockId>
+      <blockName>Test</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mx3omptx-syue5qf8z</odePageId>
+          <odeBlockId>block-mx3pdyqv-eh3dc2aqg</odeBlockId>
+          <odeIdeviceId>idevice-1796069467686-se6b5rvdi</odeIdeviceId>
+          <odeIdeviceTypeName>quick-questions</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="quext-IDevice"><div class="game-evaluation-ids js-hidden" data-id="idevice-1796069467686-se6b5rvdi" data-evaluationb="false" data-evaluationid="5f825636-b40d-45b6-ae34-79d3c3032759"></div><div class="quext-instructions QXTP-instructions"><p>Elija la respuesta correcta</p></div><div class="quext-version js-hidden">2</div><div class="quext-feedback-game"></div><div class="quext-DataGame js-hidden">%E9%B0%F3%E1%FB%F5%FC%F3%E6%E7%E0%F3%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%E7%E6%FA%FD%E0%C4%FB%F6%F7%FD%B0%A8%B0%B0%BE%B0%E6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C3%E7%D7%EA%E6%B0%BE%B0%F7%FC%F6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%FB%F6%C4%FB%F6%F7%FD%B0%A8%B0%B0%BE%B0%E1%E6%F3%E0%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%D7%EA%F7%B0%A8%B0%B7%A1%D1%E2%B7%A1%D7%D7%FE%FB%F8%F3%B7%A0%A2%FE%F3%B7%A0%A2%E0%F7%E1%E2%E7%F7%E1%E6%F3%B7%A0%A2%F1%FD%E0%E0%F7%F1%E6%F3%B7%A1%D1%BD%E2%B7%A1%D7%B0%BE%B0%FB%FC%E1%E6%E0%E7%F1%E6%FB%FD%FC%E1%B0%A8%B0%D7%FE%FB%F8%F3%B2%FE%F3%B2%E0%F7%E1%E2%E7%F7%E1%E6%F3%B2%F1%FD%E0%E0%F7%F1%E6%F3%B2%B0%BE%B0%E1%FA%FD%E5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%FD%E2%E6%FB%FD%FC%E1%C0%F3%FF%F6%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%F3%FC%E1%E5%F7%E0%E1%C0%F3%FF%F6%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%E1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%E6%E0%E7%F7%BE%B0%E6%FB%FF%F7%C1%FA%FD%E5%C1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A1%BE%B0%E7%E1%F7%DE%FB%E4%F7%E1%B0%A8%E6%E0%E7%F7%BE%B0%FC%E7%FF%F0%F7%E0%DE%FB%E4%F7%E1%B0%A8%A1%BE%B0%FB%E6%FB%FC%F7%E0%F3%E0%EB%B0%A8%E9%B0%E1%FA%FD%E5%D1%FE%E7%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FE%E7%F7%D5%F3%FF%F7%B0%A8%B0%B0%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F5%F7%D1%FE%E7%F7%B0%A8%A6%A2%BE%B0%E1%FA%FD%E5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%F1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%BE%B0%FF%F7%E1%E1%F3%F5%F7%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%B0%EF%BE%B0%E3%E7%F7%E1%E6%FB%FD%FC%E1%D5%F3%FF%F7%B0%A8%C9%E9%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E6%FB%FF%F7%B0%A8%A3%BE%B0%FC%E7%FF%F0%F7%E0%DD%E2%E6%FB%FD%FC%E1%B0%A8%A6%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F1%E7%E1%E6%FD%FF%C1%F1%FD%E0%F7%B0%A8%A3%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E1%FD%E7%FC%F6%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%FF%F3%F5%F7%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F4%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E6%C1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%B0%BE%B0%E3%E7%F7%EA%E6%FB%FD%FC%B0%A8%B0-%D1%E7s%FE%B2%F7%E1%B2%FE%F3%B2%E0%E7%E6%F3%B2%F7%EA%F3%F1%E6%F3%B2%F3%B2%FE%F3%B2%E3%E7%F7%B2%F6%F7%F0%F7%B2%F3%E2%E7%FC%E6%F3%E0%B2%F7%FE%B2%D6%FD%F1%E7%FF%F7%FC%E6%C0%FD%FD%E6%B2%F6%F7%FE%B2%E1%F7%E0%E4%FB%F6%FD%E0%B2%E5%F7%F0%B2%D3%E2%F3%F1%FA%F7%B2%F3%FE%B2%F1%FD%FC%F4%FB%F5%E7%E0%F3%E0%B2%D5%DE%C2%DB%B2%A3%A3%B2%E1%F7%F5h%FC%B2%E1%E7%B2%F6%FD%F1%E7%FF%F7%FC%E6%F3%F1%FBa%FC%B2%FD%F4%FB%F1%FB%F3%FE%AD%B0%BE%B0%FD%E2%E6%FB%FD%FC%E1%B0%A8%C9%B0%BD%E4%F3%E0%BD%E5%E5%E5%BD%F5%FE%E2%FB%B0%BE%B0%BD%E4%F3%E0%BD%E5%E5%E5%BD%F5%FE%E2%FB%BD%E2%E7%F0%FE%FB%F1%B0%BE%B0%BD%E4%F3%E0%BD%E5%E5%E5%BD%F5%FE%E2%FB%BD%FB%FC%E1%E6%F3%FE%FE%B0%BE%B0%BD%E4%F3%E0%BD%E5%E5%E5%BD%F5%FE%E2%FB%BD%F4%FB%FE%F7%E1%B0%CF%BE%B0%E1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A3%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E6%FB%FF%F7%B0%A8%A3%BE%B0%FC%E7%FF%F0%F7%E0%DD%E2%E6%FB%FD%FC%E1%B0%A8%A6%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F1%E7%E1%E6%FD%FF%C1%F1%FD%E0%F7%B0%A8%A3%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E1%FD%E7%FC%F6%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%FF%F3%F5%F7%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F4%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E6%C1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%B0%BE%B0%E3%E7%F7%EA%E6%FB%FD%FC%B0%A8%B0-%C3%E7%7B%B2%F1%FD%FC%F4%FB%F5%E7%E0%F3%F1%FBa%FC%B2%F3%F6%FB%F1%FB%FD%FC%F3%FE%B2%E0%F7%E3%E7%FB%F7%E0%F7%B2%FE%F3%B2%F0%F3%E1%F7%B2%F6%F7%B2%F6%F3%E6%FD%E1%B2%DF%EB%C1%C3%DE%B2%AA%BC%A2%B2%E2%F3%E0%F3%B2%E3%E7%F7%B2%D5%DE%C2%DB%B2%A3%A3%B2%F4%E7%FC%F1%FB%FD%FC%F7%B2%E1%FB%FC%B2%F3%F6%E4%F7%E0%E6%F7%FC%F1%FB%F3%E1%B2%F6%F7%B2%F4%F7%F1%FA%F3%E1%B2%EB%B2%FA%FD%E0%F3%E1%AD%B0%BE%B0%FD%E2%E6%FB%FD%FC%E1%B0%A8%C9%B0%D3%F1%E6%FB%E4%F3%E0%B2%F7%FE%B2%FF%FD%E6%FD%E0%B2%DF%EB%DB%C1%D3%DF%B2%F7%FC%B2%E6%FD%F6%F3%E1%B2%FE%F3%E1%B2%E6%F3%F0%FE%F3%E1%B0%BE%B0%D6%F3%E0%B2%E2%F7%E0%FF%FB%E1%FD%E1%B2%F6%F7%B2%F3%F6%FF%FB%FC%FB%E1%E6%E0%F3%F6%FD%E0%B2%BA%D3%DE%DE%B2%C2%C0%DB%C4%DB%DE%D7%D5%D7%C1%BB%B2%F3%FE%B2%E7%E1%E7%F3%E0%FB%FD%B2%F6%F7%B2%D5%DE%C2%DB%B2%E1%FD%F0%E0%F7%B2%E6%FD%F6%F3%B2%FE%F3%B2%FB%FC%E1%E6%F3%FC%F1%FB%F3%B2%DF%EB%C1%C3%DE%B0%BE%B0%D1%F3%E0%F5%F3%E0%B2%FE%F3%E1%B2%E8%FD%FC%F3%E1%B2%FA%FD%E0%F3%E0%FB%F3%E1%B2%F7%FC%B2%DF%EB%C1%C3%DE%B2%EB%B2%F1%FD%FC%F1%F7%F6%F7%E0%B2%E2%F7%E0%FF%FB%E1%FD%B2%C1%D7%DE%D7%D1%C6%B2%E1%FD%F0%E0%F7%B2%FF%EB%E1%E3%FE%BC%E6%FB%FF%F7%CD%E8%FD%FC%F7%CD%FC%F3%FF%F7%B2%F3%FE%B2%E7%E1%E7%F3%E0%FB%FD%B2%F6%F7%B2%D5%DE%C2%DB%B0%BE%B0%D6%F7%E1%F3%F1%E6%FB%E4%F3%E0%B2%FE%F3%B2%F1%FD%F6%FB%F4%FB%F1%F3%F1%FBa%FC%B2%E7%E6%F4%AA%FF%F0%A6%B0%CF%BE%B0%E1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A0%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E6%FB%FF%F7%B0%A8%A3%BE%B0%FC%E7%FF%F0%F7%E0%DD%E2%E6%FB%FD%FC%E1%B0%A8%A6%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F1%E7%E1%E6%FD%FF%C1%F1%FD%E0%F7%B0%A8%A3%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E1%FD%E7%FC%F6%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%FF%F3%F5%F7%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F4%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E6%C1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%B0%BE%B0%E3%E7%F7%EA%E6%FB%FD%FC%B0%A8%B0-%C3%E7%7B%B2%F7%FE%F7%FF%F7%FC%E6%FD%E1%B2%E1%FD%FC%B2%FB%FF%E2%E0%F7%E1%F1%FB%FC%F6%FB%F0%FE%F7%E1%B2%FB%FC%F1%FE%E7%FB%E0%B2%F7%FC%B2%E7%FC%F3%B2%F1%FD%E2%FB%F3%B2%F6%F7%B2%E1%F7%F5%E7%E0%FB%F6%F3%F6%B2%F1%FD%FF%E2%FE%F7%E6%F3%B2%F6%F7%B2%D5%DE%C2%DB%B2%E2%F3%E0%F3%B2%E2%FD%F6%F7%E0%B2%E0%F7%E1%E6%F3%E7%E0%F3%E0%B2%F7%FE%B2%E1%FB%E1%E6%F7%FF%F3%B2%7F%FC%E6%F7%F5%E0%FD%B2%F7%FC%B2%FD%E6%E0%FD%B2%E1%F7%E0%E4%FB%F6%FD%E0%AD%B0%BE%B0%FD%E2%E6%FB%FD%FC%E1%B0%A8%C9%B0H%FC%FB%F1%F3%FF%F7%FC%E6%F7%B2%F7%FE%B2%F6%FB%E0%F7%F1%E6%FD%E0%FB%FD%B2%BD%E4%F3%E0%BD%E5%E5%E5%BD%F5%FE%E2%FB%BD%FB%FC%E1%E6%F3%FE%FE%B2%EB%B2%F7%FE%B2%F3%E0%F1%FA%FB%E4%FD%B2%FB%FC%F6%F7%EA%BC%E2%FA%E2%B0%BE%B0%C1%FD%FE%FD%B2%F7%FE%B2%E4%FD%FE%F1%F3%F6%FD%B2%BC%E1%E3%FE%B2%F6%F7%B2%FE%F3%B2%F0%F3%E1%F7%B2%F6%F7%B2%F6%F3%E6%FD%E1%B0%BE%B0%D7%FE%B2%E4%FD%FE%F1%F3%F6%FD%B2%F6%F7%B2%FE%F3%B2%F0%F3%E1%F7%B2%F6%F7%B2%F6%F3%E6%FD%E1%B2%F8%E7%FC%E6%FD%B2%F1%FD%FC%B2%FE%FD%E1%B2%F6%FB%E0%F7%F1%E6%FD%E0%FB%FD%E1%B2%F1%FD%FC%F4%FB%F5%BD%BE%B2%F4%FB%FE%F7%E1%BD%B2%EB%B2%FF%F3%E0%F9%F7%E6%E2%FE%F3%F1%F7%BD%B0%BE%B0%D7%FE%B2%F3%E0%F1%FA%FB%E4%FD%B2%F6%F7%B2%F1%FD%FC%F4%FB%F5%E7%E0%F3%F1%FBa%FC%B2%F6%F7%B2%D3%E2%F3%F1%FA%F7%B2%EB%B2%FE%FD%E1%B2%FE%FD%F5%E1%B2%F6%F7%FE%B2%E1%FB%E1%E6%F7%FF%F3%B2%FD%E2%F7%E0%F3%E6%FB%E4%FD%B0%CF%BE%B0%E1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A0%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E6%FB%FF%F7%B0%A8%A3%BE%B0%FC%E7%FF%F0%F7%E0%DD%E2%E6%FB%FD%FC%E1%B0%A8%A6%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F1%E7%E1%E6%FD%FF%C1%F1%FD%E0%F7%B0%A8%A3%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E1%FD%E7%FC%F6%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%FF%F3%F5%F7%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F4%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E6%C1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%B0%BE%B0%E3%E7%F7%EA%E6%FB%FD%FC%B0%A8%B0%D7%FC%B2%F7%FE%B2%F1%F3%E1%FD%B2%E2%E0s%F1%E6%FB%F1%FD%B2%F6%F7%B2%FE%F3%B2%D3%F1%F3%F6%F7%FF%FB%F3%B2%D8%E7%FE%FB%FD%B2%C4%F7%E0%FC%F7%BE%B2-%E3%E7%7B%B2%FA%F7%E0%E0%F3%FF%FB%F7%FC%E6%F3%B2%E1%F7%B2%FB%FC%E1%E6%F3%FE%F3%B2%F7%FC%B2%FE%FD%E1%B2%E1%F7%E0%E4%FB%F6%FD%E0%F7%E1%B2%F6%F7%B2%C5%FD%E0%F6%C2%E0%F7%E1%E1%B2%EB%B2%DF%FD%FD%F6%FE%F7%B2%E2%F3%E0%F3%B2%E3%E7%F7%B2%F3%E2%F3%E0%F7%E8%F1%F3%FC%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F7%FC%B2%F7%FE%B2%FB%FC%E4%F7%FC%E6%F3%E0%FB%FD%B2%F6%F7%B2%F3%F1%E6%FB%E4%FD%E1%B2%F6%F7%B2%D5%DE%C2%DB%AD%B0%BE%B0%FD%E2%E6%FB%FD%FC%E1%B0%A8%C9%B0%D5%DE%C2%DB%B2%DF%F3%E0%F9%F7%E6%E2%FE%F3%F1%F7%B0%BE%B0%D5%DE%C2%DB%B2%D3%F5%F7%FC%E6%B0%BE%B0%D1%FE%FD%E7%F6%F4%FE%F3%E0%F7%B2%C6%E7%FC%FC%F7%FE%B0%BE%B0%E2%FA%E2%DF%EB%D3%F6%FF%FB%FC%B0%CF%BE%B0%E1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A3%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%BE%E9%B0%E6%EB%E2%F7%B0%A8%A2%BE%B0%E6%FB%FF%F7%B0%A8%A3%BE%B0%FC%E7%FF%F0%F7%E0%DD%E2%E6%FB%FD%FC%E1%B0%A8%A6%BE%B0%EA%B0%A8%A2%BE%B0%EB%B0%A8%A2%BE%B0%F3%E7%E6%FA%FD%E0%B0%A8%B0%B0%BE%B0%F3%FE%E6%B0%A8%B0%B0%BE%B0%F1%E7%E1%E6%FD%FF%C1%F1%FD%E0%F7%B0%A8%A3%BE%B0%E7%E0%FE%B0%A8%B0%B0%BE%B0%F3%E7%F6%FB%FD%B0%A8%B0%B0%BE%B0%E1%FD%E7%FC%F6%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%FF%F3%F5%F7%C4%FB%F6%F7%FD%B0%A8%A3%BE%B0%FB%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F4%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%E6%C1%FB%FE%F7%FC%E6%C4%FB%F6%F7%FD%B0%A8%A2%BE%B0%F7%C6%F7%EA%E6%B0%A8%B0%B0%BE%B0%E3%E7%F7%EA%E6%FB%FD%FC%B0%A8%B0-%C3%E7%7B%B2%E2%F3%E0s%FF%F7%E6%E0%FD%B2%F6%F7%F0%F7%FF%FD%E1%B2%F3c%F3%F6%FB%E0%B2%F3%FE%B2%F1%FD%FF%F3%FC%F6%FD%B2%F1%FE%FD%E7%F6%F4%FE%F3%E0%F7%F6%B2%E6%E7%FC%FC%F7%FE%B2%E2%F3%E0%F3%B2%E3%E7%F7%B2%FC%E7%F7%E1%E6%E0%FD%B2%C4%FB%E0%E6%E7%F3%FE%DA%FD%E1%E6%B2%F6%F7%B2%D3%E2%F3%F1%FA%F7%B2%F7%FC%B2%FE%FD%F1%F3%FE%B2%BA%F5%FE%E2%FB%BC%F5%E0%E7%E2%FD%A4%BC%E6%F7%E1%E6%BB%B2%E0%F7%F1%FD%FC%FD%E8%F1%F3%B2%F1%FD%E0%E0%F7%F1%E6%F3%FF%F7%FC%E6%F7%B2%FE%F3%E1%B2%E2%F7%E6%FB%F1%FB%FD%FC%F7%E1%B2%F7%FC%E6%E0%F3%FC%E6%F7%E1%B2%F6%F7%E1%F6%F7%B2%DB%FC%E6%F7%E0%FC%F7%E6%AD%B0%BE%B0%FD%E2%E6%FB%FD%FC%E1%B0%A8%C9%B0%BF%BF%E2%FD%E0%E6%BF%F4%FD%E0%E5%F3%E0%F6%B2%A1%A1%A2%A4%B0%BE%B0%BF%BF%F6%FB%E1%F3%F0%FE%F7%BF%FA%E6%E6%E2%E1%B0%BE%B0%BF%BF%FA%E6%E6%E2%BF%FA%FD%E1%E6%BF%FA%F7%F3%F6%F7%E0%B2%F5%FE%E2%FB%BC%F5%E0%E7%E2%FD%A4%BC%E6%F7%E1%E6%B0%BE%B0%BF%BF%F4%FD%E0%F1%F7%BF%FB%FC%E1%E6%F3%FE%FE%B0%CF%BE%B0%E1%FD%FE%E7%E6%FB%FD%FC%B0%A8%A0%BE%B0%FF%E1%F5%DA%FB%E6%B0%A8%B0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%B0%A8%B0%B0%EF%CF%BE%B0%FB%E1%C1%F1%FD%E0%FF%B0%A8%A2%BE%B0%E6%F7%EA%E6%D0%E7%E6%E6%FD%FC%C1%F1%FD%E0%FF%B0%A8%B0%D5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%E0%F7%E2%F7%F3%E6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%E6%E0%E7%F7%BE%B0%E5%F7%FB%F5%FA%E6%F7%F6%B0%A8%A3%A2%A2%BE%B0%E6%FB%E6%FE%F7%B0%A8%B0%B0%BE%B0%F1%E7%E1%E6%FD%FF%C1%F1%FD%E0%F7%B0%A8%F4%F3%FE%E1%F7%BE%B0%E6%F7%EA%E6%D3%F4%E6%F7%E0%B0%A8%B0%B0%BE%B0%E6%F7%EA%E6%D4%F7%F7%F6%D0%F3%F1%F9%B0%A8%B0%B0%BE%B0%F5%F3%FF%F7%DF%FD%F6%F7%B0%A8%A3%BE%B0%F4%F7%F7%F6%D0%F3%F1%F9%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%D4%D0%B0%A8%A3%A2%A2%BE%B0%E4%F7%E0%E1%FB%FD%FC%B0%A8%A0%BE%B0%F1%E7%E1%E6%FD%FF%DF%F7%E1%E1%F3%F5%F7%E1%B0%A8%F4%F3%FE%E1%F7%BE%B0%E2%F7%E0%F1%F7%FC%E6%F3%F8%F7%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%A3%A2%A2%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%B0%A8%F4%F3%FE%E1%F7%BE%B0%F7%E4%F3%FE%E7%F3%E6%FB%FD%FC%DB%D6%B0%A8%B0%A7%F4%AA%A0%A7%A4%A1%A4%BF%F0%A6%A2%F6%BF%A6%A7%F0%A4%BF%F3%F7%A1%A6%BF%A5%AB%F6%A1%F1%A1%A2%A1%A0%A5%A7%AB%B0%BE%B0%E2%F3%E1%E1%C1%F1%FD%E0%F7%DF%FD%F6%F7%B0%A8%B0%F5%FE%FD%F0%F3%FE%B0%BE%B0%E2%F3%E1%E1%C1%F1%FD%E0%F7%D1%E7%E1%E6%FD%FF%B0%A8%A7%BE%B0%F5%FE%FD%F0%F3%FE%C6%FB%FF%F7%B0%A8%A3%BE%B0%FB%F6%B0%A8%B0%FB%F6%F7%E4%FB%F1%F7%BF%A3%A5%AB%A4%A2%A4%AB%A6%A4%A5%A4%AA%A4%BF%E1%F7%A4%F0%A7%E0%E4%F6%FB%B0%BE%B0%FF%E1%F5%E1%B0%A8%E9%B0%FF%E1%F5%C1%E6%F3%E0%E6%D5%F3%FF%F7%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F7%FF%E2%F7%E8%F3%E0%B0%BE%B0%FF%E1%F5%C1%E7%F0%FF%FB%E6%B0%A8%B0%D7%FC%E4%FB%F3%E0%B0%BE%B0%FF%E1%F5%D1%FE%E7%F7%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%E2%FB%E1%E6%F3%B2%F7%E1%A8%B0%BE%B0%FF%E1%F5%DC%F7%E5%D5%F3%FF%F7%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F7%FF%E2%F7%E8%F3%E0%B2%FD%E6%E0%F3%B2%E2%F3%E0%E6%FB%F6%F3%B0%BE%B0%FF%E1%F5%D1%FD%F6%F7%D3%F1%F1%F7%E1%E1%B0%A8%B0%D1a%F6%FB%F5%FD%B2%F6%F7%B2%F3%F1%F1%F7%E1%FD%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%DE%FD%FD%F9%FB%FC%F5%B0%A8%B03%D5%F7%FC%FB%F3%FE%B3%B2%DE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B2%E3%E7%F7%B2%F7%E1%E6%F3%F0%F3%B2%F0%E7%E1%F1%F3%FC%F6%FD%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%E6%F3%E0%E6%B0%A8%B0%C2%E7%FE%E1%F3%B2%F3%E3%E7%7F%B2%E2%F3%E0%F3%B2%F8%E7%F5%F3%E0%B0%BE%B0%FF%E1%F5%D7%E0%E0%FD%E0%E1%B0%A8%B0%D7%E0%E0%FD%E0%F7%E1%B0%BE%B0%FF%E1%F5%DA%FB%E6%E1%B0%A8%B0%D3%F1%FB%F7%E0%E6%FD%E1%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C5%F7%FB%F5%FA%E6%B0%A8%B0%C2%F7%E1%FD%B0%BE%B0%FF%E1%F5%DF%FB%FC%FB%FF%FB%E8%F7%B0%A8%B0%DF%FB%FC%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%DF%F3%EA%FB%FF%FB%E8%F7%B0%A8%B0%DF%F3%EA%FB%FF%FB%E8%F3%E0%B0%BE%B0%FF%E1%F5%C6%FB%FF%F7%B0%A8%B0%C6%FB%F7%FF%E2%FD%B2%E2%FD%E0%B2%E2%E0%F7%F5%E7%FC%E6%F3%B0%BE%B0%FF%E1%F5%DE%FB%E4%F7%B0%A8%B0%C4%FB%F6%F3%B0%BE%B0%FF%E1%F5%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C2%F3%FC%E6%F3%FE%FE%F3%B2%D1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%D7%EA%FB%E6%D4%E7%FE%FE%C1%F1%E0%F7%F7%FC%B0%A8%B0%C1%F3%FE%FB%E0%B2%F6%F7%FE%B2%FF%FD%F6%FD%B2%E2%F3%FC%E6%F3%FE%FE%F3%B2%F1%FD%FF%E2%FE%F7%E6%F3%B0%BE%B0%FF%E1%F5%DC%E7%FF%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B0%DCh%FF%F7%E0%FD%B2%F6%F7%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B0%BE%B0%FF%E1%F5%DC%FD%DB%FF%F3%F5%F7%B0%A8%B0%C2%E0%F7%F5%E7%FC%E6%F3%B2%E1%FB%FC%B2%FB%FFs%F5%F7%FC%F7%E1%B0%BE%B0%FF%E1%F5%D1%FD%FD%FE%B0%A8%B03%D0%FB%F7%FC%B3%B0%BE%B0%FF%E1%F5%DE%FD%E1%F7%C6%B0%A8%B0%DA%F3%B2%E2%F7%E0%F6%FB%F6%FD%B2%A1%A1%A2%B2%E2%E7%FC%E6%FD%E1%B0%BE%B0%FF%E1%F5%DE%FD%E1%F7%DE%FB%E4%F7%B0%A8%B0%DA%F3%B2%E2%F7%E0%F6%FB%F6%FD%B2%E7%FC%F3%B2%E4%FB%F6%F3%B0%BE%B0%FF%E1%F5%DE%FD%E1%E6%DE%FB%E4%F7%E1%B0%A8%B03%DA%F3%B2%E2%F7%E0%F6%FB%F6%FD%B2%E6%FD%F6%F3%E1%B2%E1%E7%E1%B2%E4%FB%F6%F3%E1%B3%B0%BE%B0%FF%E1%F5%D3%FE%FE%C3%E7%F7%E1%E6%FB%FD%FC%E1%B0%A8%B03%D1%FD%FF%E2%FE%F7%E6%F3%F6%F3%E1%B2%FE%F3%E1%B2%E2%E0%F7%F5%E7%FC%E6%F3%E1%B3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F7%E1%B0%A8%B03%D1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%D7%EA%F1%F7%FE%F7%FC%E6%F7%B3%B2%EE%B23%D5%F7%FC%FB%F3%FE%B3%B2%EE%B23%DF%E7%EB%B2%F0%FB%F7%FC%B3%B2%EE%B23%C2%F7%E0%F4%F7%F1%E6%FD%B3%B0%BE%B0%FF%E1%F5%D4%F3%FB%FE%E7%E0%F7%E1%B0%A8%B03%DC%FD%B2%F7%E0%F3%B2%F7%E1%FD%B3%B2%EE%B23%DB%FC%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DC%FD%B2%F7%E1%B2%F1%FD%E0%E0%F7%F1%E6%FD%B3%B2%EE%B23%DE%FD%B2%E1%F7%FC%E6%FB%FF%FD%E1%B3%B2%EE%B23%D7%E0%E0%FD%E0%B3%B0%BE%B0%FF%E1%F5%C1%F1%FD%E0%F7%C1%F1%FD%E0%FF%B0%A8%B0%DE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FC%FD%B2%E1%F7%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E2%FD%E0%E3%E7%F7%B2%F7%E1%E6%F3%B2%E2s%F5%FB%FC%F3%B2%FC%FD%B2%F4%FD%E0%FF%F3%B2%E2%F3%E0%E6%F7%B2%B2%F6%F7%B2%E7%FC%B2%E2%F3%E3%E7%F7%E6%F7%B2%C1%D1%DD%C0%DF%BC%B0%BE%B0%FF%E1%F5%C3%E7%F7%E1%E6%FB%FD%FC%B0%A8%B0%C2%E0%F7%F5%E7%FC%E6%F3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%C1%F1%FD%E0%F7%B0%A8%B03%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E7%FC%F3%B2%E4%F7%E8%B3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%B0%A8%B0%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%B0%BE%B0%FF%E1%F5%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%DB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%D3%E7%E6%FA%FD%E0%B0%A8%B0%D3%E7%E6%FD%E0%7F%F3%B0%BE%B0%FF%E1%F5%DD%FC%FE%EB%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B2%C1%FD%FE%FD%B2%E2%E7%F7%F6%F7%B2%F8%E7%F5%F3%E0%B2%E7%FC%F3%B2%E4%F7%E8%BC%B0%BE%B0%FF%E1%F5%C1%F3%E4%F7%D3%E7%E6%FD%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E1%F7%B2%F5%E7%F3%E0%F6%F3%E0s%B2%F3%E7%E6%FD%FFs%E6%FB%F1%F3%FF%F7%FC%E6%F7%B2%F6%F7%E1%E2%E7%7B%E1%B2%F6%F7%B2%F1%F3%F6%F3%B2%E2%E0%F7%F5%E7%FC%E6%F3%BC%B0%BE%B0%FF%E1%F5%CB%FD%E7%C1%F1%FD%E0%F7%B0%A8%B0%C1%E7%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C1%F7%E4%F7%E0%F3%FE%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%F7%F6%F7%B2%F5%E7%F3%E0%F6%F3%E0%B2%FE%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%E6%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%F1%FD%FF%FD%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%CB%FD%E7%DE%F3%E1%E6%C1%F1%FD%E0%F7%B0%A8%B0%DE%F3%B2h%FE%E6%FB%FF%F3%B2%E2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%F5%E7%F3%E0%F6%F3%F6%F3%B2%F7%E1%B0%BE%B0%FF%E1%F5%D3%F1%E6%FB%E6%EB%D1%FD%FF%E2%FE%EB%B0%A8%B0%CB%F3%B2%FA%F3%B2%E0%F7%F3%FE%FB%E8%F3%F6%FD%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%BC%B0%BE%B0%FF%E1%F5%C2%FE%F3%EB%C1%F7%E4%F7%E0%F3%FE%C6%FB%FF%F7%E1%B0%A8%B0%C2%E7%F7%F6%F7%B2%E0%F7%F3%FE%FB%E8%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%B2%F1%E7%F3%FC%E6%F3%E1%B2%E4%F7%F1%F7%E1%B2%E3%E7%FB%F7%E0%F3%B0%BE%B0%FF%E1%F5%C6%E0%EB%D3%F5%F3%FB%FC%B0%A8%B0%DC%F7%F1%F7%E1%FB%E6%F3%E1%B2%F3%FE%B2%FF%F7%FC%FD%E1%B2%B7%E1%B7%B2%F6%F7%B2%E0%F7%E1%E2%E7%F7%E1%E6%F3%E1%B2%F1%FD%E0%E0%F7%F1%E6%F3%E1%B2%E2%F3%E0%F3%B2%FD%F0%E6%F7%FC%F7%E0%B2%FE%F3%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%BC%B2%DB%FC%E6%7B%FC%E6%F3%FE%FD%B2%F6%F7%B2%FC%E7%F7%E4%FD%BC%B0%BE%B0%FF%E1%F5%C4%FB%F6%F7%FD%DB%FC%E6%E0%FD%B0%A8%B0%C4%7F%F6%F7%FD%B2%F6%F7%B2%FB%FC%E6%E0%FD%F6%E7%F1%F1%FBa%FC%B0%BE%B0%FF%E1%F5%D1%FE%FD%E1%F7%B0%A8%B0%D1%F7%E0%E0%F3%E0%B0%BE%B0%FF%E1%F5%DD%E2%E6%FB%FD%FC%B0%A8%B0%DD%E2%F1%FBa%FC%B0%BE%B0%FF%E1%F5%C7%E1%F7%D4%E7%FE%DB%FC%F4%FD%E0%FF%F3%E6%FB%FD%FC%B0%A8%B0%F7%B2%FB%FC%F4%FD%E0%FF%F3%F1%FBa%FC%B2%E3%E7%F7%B2%E1%F7%E0s%B2%FF%E7%EB%B2h%E6%FB%FE%B0%BE%B0%FF%E1%F5%DE%FD%F3%F6%FB%FC%F5%B0%A8%B0%D1%F3%E0%F5%F3%FC%F6%FD%BC%B2%D7%E1%E2%F7%E0%F7%BE%B2%E2%FD%E0%B2%F4%F3%E4%FD%E0%BC%BC%BC%B0%BE%B0%FF%E1%F5%C2%FD%FB%FC%E6%E1%B0%A8%B0%E2%E7%FC%E6%FD%E1%B0%BE%B0%FF%E1%F5%D3%E7%F6%FB%FD%B0%A8%B0%D3%E7%F6%FB%FD%B0%BE%B0%FF%E1%F5%D7%FC%F6%D5%F3%FF%F7%C1%F1%FD%E0%F7%B0%A8%B0%DB%FC%FB%F1%FB%F3%B2%F7%FE%B2%F8%E7%F7%F5%FD%BC%BC%BC%B0%BE%B0%FF%E1%F5%C7%FC%F1%FD%FF%E2%FE%F7%E6%F7%F6%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%F1%FD%FF%E2%FE%F7%E6%F3%F6%F3%B0%BE%B0%FF%E1%F5%C1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C7%FC%E1%E7%F1%F1%F7%E1%E1%F4%E7%FE%D3%F1%E6%FB%E4%FB%E6%EB%B0%A8%B0%D3%F1%E6%FB%E4%FB%F6%F3%F6%B2%FC%FD%B2%E1%E7%E2%F7%E0%F3%F6%F3%BC%B2%C2%E7%FC%E6%E7%F3%F1%FBa%FC%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C2%F3%E1%E1%C1%F1%FD%E0%F7%B0%A8%B0%C2%E7%FC%E6%E7%F3%F1%FBa%FC%B2%FF%7F%FC%FB%FF%F3%B2%FC%F7%F1%F7%E1%F3%E0%FB%F3%B2%E2%F3%E0%F3%B2%F3%E2%E0%FD%F0%F3%E0%B2%F7%E1%E6%F3%B2%F3%F1%E6%FB%E4%FB%F6%F3%F6%A8%B2%B7%E1%B0%BE%B0%FF%E1%F5%C6%EB%E2%F7%D5%F3%FF%F7%B0%A8%B0%C2%E0%F7%F5%E7%FC%E6%F3%E1%B2%E0s%E2%FB%F6%F3%E1%B0%EF%EF</div><div class="quext-bns js-hidden">Su navegador no es compatible con esta herramienta.</div></div>]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>

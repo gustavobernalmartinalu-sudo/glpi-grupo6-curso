@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest identifier="eXe-MANIFEST-20261130212537GTMVQP"
+  xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2"
+  xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2"
+  xmlns:imsmd="http://www.imsglobal.org/xsd/imsmd_v1p2">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <adlcp:location>imslrm.xml</adlcp:location>
+  </metadata>
+  <organizations default="eXe-20261130212537GTMVQP">
+    <organization identifier="eXe-20261130212537GTMVQP" structure="hierarchical">
+      <title>Curso GLPI</title>
+      <item identifier="ITEM-ROOT-20261130212537GTMVQP" isvisible="true">
+        <title>Curso GLPI</title>
+        <item identifier="ITEM-9544951b-34fd-4e61-862a-2c08efc258fe" identifierref="RES-9544951b-34fd-4e61-862a-2c08efc258fe" isvisible="true">
+          <title>1 Prospección del mercado</title>
+        </item>
+        <item identifier="ITEM-page-mx3o3n2e-huv0z0erh" identifierref="RES-page-mx3o3n2e-huv0z0erh" isvisible="true">
+          <title>2 Análisis técnico y arquitectura</title>
+        </item>
+        <item identifier="ITEM-page-mx3o6yja-irj48cw64" identifierref="RES-page-mx3o6yja-irj48cw64" isvisible="true">
+          <title>3 Guía de instalación y seguridad</title>
+        </item>
+        <item identifier="ITEM-page-mx3oet6p-nweqjrmta" identifierref="RES-page-mx3oet6p-nweqjrmta" isvisible="true">
+          <title>4 Caso práctico: Academia Julio Verne</title>
+        </item>
+        <item identifier="ITEM-page-mx3ogaqb-cndt1109r" identifierref="RES-page-mx3ogaqb-cndt1109r" isvisible="true">
+          <title>5 Copia de seguridad y restauración</title>
+        </item>
+        <item identifier="ITEM-page-mx3okdux-j88lnr5lb" identifierref="RES-page-mx3okdux-j88lnr5lb" isvisible="true">
+          <title>6 Publicación y acceso externo mediante Cloudfare</title>
+        </item>
+        <item identifier="ITEM-page-mx3omptx-syue5qf8z" identifierref="RES-page-mx3omptx-syue5qf8z" isvisible="true">
+          <title>7 Autoevaluación y test final</title>
+        </item>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="RES-9544951b-34fd-4e61-862a-2c08efc258fe" type="webcontent" adlcp:scormtype="sco" href="index.html">
+      <file href="index.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mx3o3n2e-huv0z0erh" type="webcontent" adlcp:scormtype="sco" href="html/2-analisis-tecnico-y-arquitectura.html">
+      <file href="html/2-analisis-tecnico-y-arquitectura.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mx3o6yja-irj48cw64" type="webcontent" adlcp:scormtype="sco" href="html/3-guia-de-instalacion-y-seguridad.html">
+      <file href="html/3-guia-de-instalacion-y-seguridad.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mx3oet6p-nweqjrmta" type="webcontent" adlcp:scormtype="sco" href="html/4-caso-practico-academia-julio-verne.html">
+      <file href="html/4-caso-practico-academia-julio-verne.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mx3ogaqb-cndt1109r" type="webcontent" adlcp:scormtype="sco" href="html/5-copia-de-seguridad-y-restauracion.html">
+      <file href="html/5-copia-de-seguridad-y-restauracion.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mx3okdux-j88lnr5lb" type="webcontent" adlcp:scormtype="sco" href="html/6-publicacion-y-acceso-externo-mediante-cloudfare.html">
+      <file href="html/6-publicacion-y-acceso-externo-mediante-cloudfare.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="RES-page-mx3omptx-syue5qf8z" type="webcontent" adlcp:scormtype="sco" href="html/7-autoevaluacion-y-test-final.html">
+      <file href="html/7-autoevaluacion-y-test-final.html"/>
+      <dependency identifierref="COMMON_FILES"/>
+    </resource>
+    <resource identifier="COMMON_FILES" type="webcontent" adlcp:scormtype="asset">
+      <file href="content.dtd"/>
+      <file href="content.xml"/>
+      <file href="content/css/base.css"/>
+      <file href="content/img/exe_powered_logo.png"/>
+      <file href="idevices/complete/cmptbackground.webp"/>
+      <file href="idevices/complete/completaIcon.png"/>
+      <file href="idevices/complete/complete.css"/>
+      <file href="idevices/complete/complete.js"/>
+      <file href="idevices/complete/exequextaudio.svg"/>
+      <file href="idevices/complete/exequextcursor.gif"/>
+      <file href="idevices/complete/exequextfull.svg"/>
+      <file href="idevices/complete/exequexthits.svg"/>
+      <file href="idevices/complete/exequextlive.png"/>
+      <file href="idevices/complete/exequextmin.svg"/>
+      <file href="idevices/complete/exequextnumber.svg"/>
+      <file href="idevices/complete/exequextreply.svg"/>
+      <file href="idevices/complete/exequextrerrors.svg"/>
+      <file href="idevices/complete/exequextscore.svg"/>
+      <file href="idevices/complete/exequextsq.svg"/>
+      <file href="idevices/complete/exequexttime.svg"/>
+      <file href="idevices/quick-questions/exequextaudio.svg"/>
+      <file href="idevices/quick-questions/exequextcursor.gif"/>
+      <file href="idevices/quick-questions/exequextfirstr.png"/>
+      <file href="idevices/quick-questions/exequextfull.svg"/>
+      <file href="idevices/quick-questions/exequexthits.svg"/>
+      <file href="idevices/quick-questions/exequextlive.png"/>
+      <file href="idevices/quick-questions/exequextlost.png"/>
+      <file href="idevices/quick-questions/exequextmin.svg"/>
+      <file href="idevices/quick-questions/exequextmoveon.svg"/>
+      <file href="idevices/quick-questions/exequextnextr.png"/>
+      <file href="idevices/quick-questions/exequextnumber.svg"/>
+      <file href="idevices/quick-questions/exequextpause.png"/>
+      <file href="idevices/quick-questions/exequextplayvideo.png"/>
+      <file href="idevices/quick-questions/exequextpreviousr.png"/>
+      <file href="idevices/quick-questions/exequextreload.svg"/>
+      <file href="idevices/quick-questions/exequextreply.svg"/>
+      <file href="idevices/quick-questions/exequextrerrors.svg"/>
+      <file href="idevices/quick-questions/exequextscore.svg"/>
+      <file href="idevices/quick-questions/exequextsq.svg"/>
+      <file href="idevices/quick-questions/exequexttime.svg"/>
+      <file href="idevices/quick-questions/exequextvideo.png"/>
+      <file href="idevices/quick-questions/exequextwon.png"/>
+      <file href="idevices/quick-questions/quextHome.png"/>
+      <file href="idevices/quick-questions/quextIcon.png"/>
+      <file href="idevices/quick-questions/quick-questions.css"/>
+      <file href="idevices/quick-questions/quick-questions.js"/>
+      <file href="idevices/text/exequextsq.svg"/>
+      <file href="idevices/text/text.css"/>
+      <file href="idevices/text/text.html"/>
+      <file href="idevices/text/text.js"/>
+      <file href="idevices/trueorfalse/exequextfull.svg"/>
+      <file href="idevices/trueorfalse/exequexthits.svg"/>
+      <file href="idevices/trueorfalse/exequextmin.svg"/>
+      <file href="idevices/trueorfalse/exequextnumber.svg"/>
+      <file href="idevices/trueorfalse/exequextreload.svg"/>
+      <file href="idevices/trueorfalse/exequextrerrors.svg"/>
+      <file href="idevices/trueorfalse/exequextscore.svg"/>
+      <file href="idevices/trueorfalse/exequextsq.svg"/>
+      <file href="idevices/trueorfalse/exequexttime.svg"/>
+      <file href="idevices/trueorfalse/tofhidesuggestion.png"/>
+      <file href="idevices/trueorfalse/tofnext.png"/>
+      <file href="idevices/trueorfalse/tofnextd.png"/>
+      <file href="idevices/trueorfalse/tofprevious.png"/>
+      <file href="idevices/trueorfalse/tofpreviousd.png"/>
+      <file href="idevices/trueorfalse/tofshowsuggestion.png"/>
+      <file href="idevices/trueorfalse/trueorfalse.css"/>
+      <file href="idevices/trueorfalse/trueorfalse.html"/>
+      <file href="idevices/trueorfalse/trueorfalse.js"/>
+      <file href="imslrm.xml"/>
+      <file href="libs/SCOFunctions.js"/>
+      <file href="libs/SCORM_API_wrapper.js"/>
+      <file href="libs/bootstrap/bootstrap.bundle.min.js"/>
+      <file href="libs/bootstrap/bootstrap.min.css"/>
+      <file href="libs/common.js"/>
+      <file href="libs/common_i18n.js"/>
+      <file href="libs/exe_export.js"/>
+      <file href="libs/favicon.ico"/>
+      <file href="libs/jquery-ui/jquery-ui.min.js"/>
+      <file href="libs/jquery/jquery.min.js"/>
+      <file href="theme/config.xml"/>
+      <file href="theme/icons/activity.png"/>
+      <file href="theme/icons/agreement.png"/>
+      <file href="theme/icons/alert.png"/>
+      <file href="theme/icons/arts.png"/>
+      <file href="theme/icons/ask.png"/>
+      <file href="theme/icons/book.png"/>
+      <file href="theme/icons/calculate.png"/>
+      <file href="theme/icons/case.png"/>
+      <file href="theme/icons/chrono.png"/>
+      <file href="theme/icons/collaborative.png"/>
+      <file href="theme/icons/competencies.png"/>
+      <file href="theme/icons/diary.png"/>
+      <file href="theme/icons/diary_alt.png"/>
+      <file href="theme/icons/discuss.png"/>
+      <file href="theme/icons/download.png"/>
+      <file href="theme/icons/draw.png"/>
+      <file href="theme/icons/english.png"/>
+      <file href="theme/icons/experiment.png"/>
+      <file href="theme/icons/explore.png"/>
+      <file href="theme/icons/file.png"/>
+      <file href="theme/icons/gallery.png"/>
+      <file href="theme/icons/geography.png"/>
+      <file href="theme/icons/guide.png"/>
+      <file href="theme/icons/history.png"/>
+      <file href="theme/icons/info.png"/>
+      <file href="theme/icons/interactive.png"/>
+      <file href="theme/icons/letters.png"/>
+      <file href="theme/icons/listen.png"/>
+      <file href="theme/icons/math.png"/>
+      <file href="theme/icons/music.png"/>
+      <file href="theme/icons/nature.png"/>
+      <file href="theme/icons/objectives.png"/>
+      <file href="theme/icons/observe.png"/>
+      <file href="theme/icons/passport.png"/>
+      <file href="theme/icons/perform.png"/>
+      <file href="theme/icons/piece.png"/>
+      <file href="theme/icons/pieces.png"/>
+      <file href="theme/icons/play.png"/>
+      <file href="theme/icons/present.png"/>
+      <file href="theme/icons/reflection.png"/>
+      <file href="theme/icons/roadmap.png"/>
+      <file href="theme/icons/share.png"/>
+      <file href="theme/icons/sport.png"/>
+      <file href="theme/icons/start.png"/>
+      <file href="theme/icons/stop.png"/>
+      <file href="theme/icons/suitcase.png"/>
+      <file href="theme/icons/technology.png"/>
+      <file href="theme/icons/think.png"/>
+      <file href="theme/icons/think_alt.png"/>
+      <file href="theme/icons/video.png"/>
+      <file href="theme/img/icons.png"/>
+      <file href="theme/img/licenses.gif"/>
+      <file href="theme/screenshot.png"/>
+      <file href="theme/style.css"/>
+      <file href="theme/style.js"/>
+    </resource>
+  </resources>
+</manifest>

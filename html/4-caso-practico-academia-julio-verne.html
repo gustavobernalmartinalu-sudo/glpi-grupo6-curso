@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx3oet6p-nweqjrmta">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<title>4 Caso práctico: Academia Julio Verne | Curso GLPI</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/SCORM_API_wrapper.js"></script>
+<script src="../libs/SCOFunctions.js"></script>
+</head>
+<body class="exe-export exe-scorm exe-scorm12" onload="loadPage()">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><main id="page-mx3oet6p-nweqjrmta" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Curso GLPI</p></div>
+<div class="page-header"><h1 class="page-title">4 Caso práctico: Academia Julio Verne</h1></div>
+</header><div id="page-content-page-mx3oet6p-nweqjrmta" class="page-content">
+<article id="block-mx3oevhb-l0cgcj812" class="box">
+<header class="box-head no-icon">
+<h1 class="box-title">Texto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796067830494-nu63ujyz4" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796067830494-nu63ujyz4&quot;}">
+<div class="exe-text-template">
+    <p>1. Creación de la entidad e identificación del grupo</p>
+<p>Dentro de Administración -&gt; Entidades, creamos la estructura organizativa para la Academia Julio Verne y configuramos nuestro identificador de grupo en el sistema como prueba de autoría.</p>
+<p>2. Inventario automático con GLPI Agent (Integración con WordPress y Moodle)</p>
+<p>Para mantener inventariada la infraestructura real de la academia, instalamos y configuramos GLPI Agent en las máquinas virtuales donde se alojan el portal WordPress y el aula virtual Moodle del centro, apuntando al servidor https://grupo6.test. Tras ejecutar el inventario, ambos servidores aparecen registrados automáticamente en Activos -&gt; Ordenadores con todo su detalle de hardware, sistema operativo y red.</p>
+<p>3. Gestión de usuarios, perfiles y catálogo de servicios</p>
+<p>- Perfiles y usuarios: Configuramos usuarios ficticios asignados a dos perfiles diferenciados: Técnico (con permisos de gestión, asignación y resolución de tickets) y Usuario final / Self-Service (restringido únicamente a crear y consultar el estado de sus propias peticiones).</p>
+<p>- Catálogo de servicios: Definimos las categorías de incidencias adaptadas a la academia: Web (WordPress), Aula virtual (Moodle) y Correo electrónico.</p>
+<p>- Formulario integrado para el alumnado: Utilizamos el motor de formularios nativo de GLPI 11 para publicar un formulario accesible al alumnado donde pueden reportar problemas de acceso o fallos en los servicios de la academia.</p>
+<p>- Regla de asignación automática: Creamos una regla de negocio en Administración -&gt; Reglas que asigna automáticamente al técnico responsable todas las incidencias cuya categoría pertenezca a Aula virtual o Web.</p>
+<p>4. Ciclo completo de incidencias, plugin e informes</p>
+<p>Se han tramitado cinco incidencias reales simuladas sobre los servicios de WordPress y Moodle de la Academia Julio Verne (por ejemplo: caída temporal del servicio web, error de matriculación en Moodle, actualización de plugin, etc.), documentando su asignación, seguimiento técnico y solución cerrada.</p>
+<p>Además, se ha instalado e integrado un plugin desde el catálogo oficial (Marketplace) y se han generado los informes estadísticos de resolución de incidencias en Soporte -&gt; Estadísticas.</p>
+</div>
+</div>
+</div>
+</article>
+</div></main>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc cc-by-sa"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">Creative Commons: Reconocimiento - compartir igual 4.0</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx3o3n2e-huv0z0erh">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<title>2 Análisis técnico y arquitectura | Curso GLPI</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/SCORM_API_wrapper.js"></script>
+<script src="../libs/SCOFunctions.js"></script>
+</head>
+<body class="exe-export exe-scorm exe-scorm12" onload="loadPage()">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><main id="page-mx3o3n2e-huv0z0erh" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Curso GLPI</p></div>
+<div class="page-header"><h1 class="page-title">2 Análisis técnico y arquitectura</h1></div>
+</header><div id="page-content-page-mx3o3n2e-huv0z0erh" class="page-content">
+<article id="block-mx3o3u0t-7tey86y51" class="box">
+<header class="box-head no-icon">
+<h1 class="box-title">Texto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796067315388-44mcrtweu" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796067315388-44mcrtweu&quot;}">
+<div class="exe-text-template">
+    <p>¿Qué es GLPI y para qué sirve?</p>
+<p>GLPI (Gestionnaire Libre de Parc Informatique) es una plataforma web de código abierto diseñada para la Gestión de Servicios de TI (ITSM) y la Gestión de Activos de TI (ITAM). Permite a las organizaciones centralizar en un único panel el inventario automático de hardware y software mediante agentes instalados en los equipos, la gestión de incidencias y peticiones de soporte Helpdesk con acuerdos de nivel de servicio o SLA, el control de contratos, licencias, proveedores y una base de conocimiento interna.</p>
+<p>¿Para qué lo usan las empresas?</p>
+<p>- Centralizar el soporte técnico (recepción, clasificación, asignación y resolución de incidencias y peticiones).</p>
+<p>- Mantener un inventario actualizado en tiempo real de ordenadores, servidores, impresoras y dispositivos de red sin auditorías manuales.</p>
+<p>- Cumplir con el marco de buenas prácticas ITIL gestión de incidencias, problemas, cambios y catálogo de servicios.</p>
+<p>- Controlar el ciclo de vida financiero y contractual de los equipos y licencias de software.</p>
+<p>Licencia</p>
+<p>GLPI es software libre distribuido bajo licencia GNU General Public License GPLv2 / GPLv3. Esto permite instalarlo, utilizarlo, auditar su código fuente y adaptarlo de forma totalmente gratuita y sin límites de usuarios o activos inventariados.</p>
+<p>Alternativas principales</p>
+<p>- osTicket (GPLv2): Alternativa libre muy ligera enfocada únicamente en la gestión básica de tickets, pero sin inventario automático (CMDB) ni gestión contractual nativa.</p>
+<p>- Odoo Helpdesk (Open Core / Enterprise): Integrado en un ERP completo; requiere licencia comercial para desbloquear funciones avanzadas de soporte.</p>
+<p>- Jira Service Management / ServiceNow (Comercial SaaS): Soluciones propietarias de pago por agente orientadas a grandes corporaciones, frente al control total en servidor propio on-premise y coste cero de licencias de GLPI.</p>
+<p>Requisitos técnicos (GLPI 11)</p>
+<p>- Sistema Operativo: Servidor Linux (Ubuntu Server / Debian) dentro de la infraestructura virtualizada (Proxmox) con 2 GB de memoria RAM.</p>
+<p>- Servidor Web: Apache 2.4 con el módulo mod_rewrite activado y el parámetro DocumentRoot apuntando obligatoriamente al directorio public/ de GLPI.</p>
+<p>- PHP: Versión 8.2 o superior (en nuestro despliegue utilizamos PHP 8.4) con las extensiones obligatorias bcmath, ctype, curl, dom, fileinfo, gd, iconv, intl, json, mbstring, mysqli, openssl, session, simplexml, xmlreader, xmlwriter y zlib.</p>
+<p>- Base de Datos: MySQL 8.0 o superior, con las tablas de zonas horarias (timezones) importadas y permiso SELECT concedido al usuario de GLPI sobre mysql.time_zone_name.</p>
+<p>- Seguridad: Acceso cifrado mediante HTTPS (TLS) en el dominio virtual glpi.grupo6.test.</p>
+<p>Arquitectura del sistema</p>
+<p>Nuestra implantación sigue una arquitectura web clásica de tres capas sobre pila LAMP (Linux, Apache, MySQL, PHP), conectada a los servidores de WordPress y Moodle de la Academia Julio Verne mediante agentes de inventario y expuesta de forma segura a Internet para demostraciones mediante un túnel cifrado de Cloudflare.</p>
+</div>
+</div>
+</div>
+</article>
+</div></main>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc cc-by-sa"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">Creative Commons: Reconocimiento - compartir igual 4.0</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

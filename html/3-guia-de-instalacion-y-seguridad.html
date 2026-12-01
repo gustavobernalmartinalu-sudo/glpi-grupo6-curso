@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx3o6yja-irj48cw64">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<title>3 Guía de instalación y seguridad | Curso GLPI</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/SCORM_API_wrapper.js"></script>
+<script src="../libs/SCOFunctions.js"></script>
+</head>
+<body class="exe-export exe-scorm exe-scorm12" onload="loadPage()">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><main id="page-mx3o6yja-irj48cw64" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Curso GLPI</p></div>
+<div class="page-header"><h1 class="page-title">3 Guía de instalación y seguridad</h1></div>
+</header><div id="page-content-page-mx3o6yja-irj48cw64" class="page-content">
+<article id="block-mx3o71gg-pxqriw96e" class="box">
+<header class="box-head no-icon">
+<h1 class="box-title">Texto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796067464991-4aug58j8c" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796067464991-4aug58j8c&quot;}">
+<div class="exe-text-template">
+    <p>1. Preparación de la pila LAMP y dependencias</p>
+<p>Partiendo de nuestra máquina virtual del Grupo 6 con Ubuntu Server, instalamos el servidor web Apache, el gestor de bases de datos MySQL 8.0, PHP 8.4 y todas las extensiones requeridas por GLPI 11 (bcmath, mbstring, openssl, intl, gd, curl, xml, mysqli, zip).</p>
+<p>2. Configuración de la base de datos y zonas horarias</p>
+<p>Creamos una base de datos exclusiva llamada glpi con codificación utf8mb4 y un usuario dedicado (glpi_user) con privilegios limitados únicamente a dicha base de datos (principio de mínimo privilegio). Además, cargamos las zonas horarias del sistema en MySQL (mysql_tzinfo_to_sql) y otorgamos permiso de lectura (SELECT) sobre mysql.time_zone_name al usuario de GLPI.</p>
+<p>3. Descarga, permisos y VirtualHost en Apache</p>
+<p>Descargamos la versión oficial de GLPI 11 desde el repositorio oficial de GitHub y la descomprimimos en /var/www/glpi. Asignamos la propiedad de los archivos al usuario del servidor web (www-data) con permisos estrictos.</p>
+<p>Siguiendo la documentación oficial de seguridad de GLPI 11, configuramos el VirtualHost de Apache para el dominio glpi.grupo6.test haciendo que el DocumentRoot apunte directamente al subdirectorio /var/www/glpi/public, evitando así exponer archivos internos de configuración o datos. Asimismo, habilitamos el módulo SSL y configuramos HTTPS.</p>
+<p>4. Asistente de instalación web y medidas de seguridad</p>
+<p>Accedemos vía navegador a https://grupo6.test para completar el asistente gráfico:</p>
+<p>- Selección de idioma (Español) y aceptación de la licencia GPL.</p>
+<p>- Comprobación de requisitos del entorno (todos los controles en verde).</p>
+<p>- Conexión e inicialización de la base de datos glpi.</p>
+<p>Una vez finalizada la instalación, aplicamos las medidas de seguridad obligatorias:</p>
+<p>1. Eliminación completa del directorio /var/www/glpi/install para impedir reinstalaciones no autorizadas</p>
+<p>2. Cambio inmediato de las contraseñas por defecto de los usuarios predeterminados (glpi, tech, post-only, normal)</p>
+</div>
+</div>
+</div>
+</article>
+</div></main>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc cc-by-sa"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">Creative Commons: Reconocimiento - compartir igual 4.0</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

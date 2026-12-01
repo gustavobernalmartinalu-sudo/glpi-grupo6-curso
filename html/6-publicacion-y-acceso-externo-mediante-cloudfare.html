@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx3okdux-j88lnr5lb">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<title>6 Publicación y acceso externo mediante Cloudfare | Curso GLPI</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/SCORM_API_wrapper.js"></script>
+<script src="../libs/SCOFunctions.js"></script>
+</head>
+<body class="exe-export exe-scorm exe-scorm12" onload="loadPage()">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><main id="page-mx3okdux-j88lnr5lb" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Curso GLPI</p></div>
+<div class="page-header"><h1 class="page-title">6 Publicación y acceso externo mediante Cloudfare</h1></div>
+</header><div id="page-content-page-mx3okdux-j88lnr5lb" class="page-content">
+<article id="block-mx3okgl6-um7zzs4e6" class="box">
+<header class="box-head no-icon">
+<h1 class="box-title">Texto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796068091129-yjbe49fur" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796068091129-yjbe49fur&quot;}">
+<div class="exe-text-template">
+    <p>1. Publicación del material formativo</p>
+<p><br />Este curso creado con eXeLearning se ha publicado por partida doble para cubrir tanto el seguimiento académico como la difusión abierta:</p>
+<p><br />- En Moodle (Formato SCORM 1.2 / 2004): Exportado como paquete SCORM para permitir el registro de calificaciones del cuestionario final en el libro de notas del aula virtual.</p>
+<p><br />- En Internet (Sitio Web Estático en Netlify / Vercel): Exportado como sitio web HTML5 responsivo y desplegado en la nube mediante integración continua para su consulta pública desde cualquier dispositivo.</p>
+<p><br />2. Demostración en Internet mediante Túnel de Cloudflare (cloudflared)</p>
+<p><br />Para exponer de forma segura nuestro servidor local glpi.grupo6.test a Internet durante la defensa sin necesidad de abrir puertos en el cortafuegos del centro ni disponer de IP pública fija, utilizamos Cloudflare Tunnel (cloudflared).</p>
+<p><br />Análisis de viabilidad y configuración técnica en GLPI 11:</p>
+<p><br />- ¿Es viable? Sí, es totalmente viable mediante un túnel rápido (Quick Tunnel) o un túnel autenticado, aunque requiere contemplar dos detalles técnicos importantes de GLPI:</p>
+<p><br /> 1. Certificado autofirmado local: Como nuestro Apache escucha en HTTPS local (https://grupo6.test) con un certificado autofirmado, cloudflared rechazaría la conexión por defecto a menos que se añada el parámetro --no-tls-verify (o se apunte al puerto HTTP interno si está habilitado).</p>
+<p><br /> 2. Cabeceras de Proxy Inverso y Cookies de Sesión: GLPI valida el origen de la petición (Host y X-Forwarded-Proto). Al pasar por el túnel de Cloudflare (*.trycloudflare.com), debemos indicar la cabecera --http-host-header glpi.grupo6.test para que Apache enrute la petición al VirtualHost correcto y GLPI no bloquee las cookies de sesión ni genere bucles de redirección.</p>
+<p><br />Comando utilizado para levantar el túnel:</p>
+<p><br />bash</p>
+<p><br />cloudflared tunnel --url https://127.0.0.1:443 --http-host-header glpi.grupo6.test --no-tls-verify<br />Usa el código con precaución.</p>
+<p><br />Nota sobre autoría, licencias y uso de Inteligencia Artificial:</p>
+<p><br />- Todo el contenido de este curso se distribuye bajo licencia Creative Commons Reconocimiento-CompartirIgual 4.0 Internacional (CC BY-SA 4.0).</p>
+<p><br />- Los nombres de usuarios, correos e incidencias mostrados son ficticios.</p>
+<p><br />- Para la elaboración de este proyecto se ha utilizado asistencia de Inteligencia Artificial como herramienta de apoyo para estructurar el guion del curso, redactar plantillas de documentación y verificar la sintaxis de comandos, siendo todo el código y configuración probados y validados por los miembros del Grupo 6 en su máquina virtual.</p>
+</div>
+</div>
+</div>
+</article>
+</div></main>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc cc-by-sa"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">Creative Commons: Reconocimiento - compartir igual 4.0</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>

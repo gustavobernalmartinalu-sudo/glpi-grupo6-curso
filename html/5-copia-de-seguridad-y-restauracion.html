@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es" id="exe-page-mx3ogaqb-cndt1109r">
+<head>
+<meta charset="utf-8">
+<meta name="generator" content="eXeLearning v4.0.6">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="exe-pass-score" content="5">
+<link rel="license" type="text/html" href="https://creativecommons.org/licenses/by-sa/4.0/">
+<title>5 Copia de seguridad y restauración | Curso GLPI</title>
+<link rel="icon" type="image/x-icon" href="../libs/favicon.ico">
+<script>document.querySelector("html").classList.add("js");</script><script src="../libs/jquery/jquery.min.js"> </script><script src="../libs/common_i18n.js"> </script><script src="../libs/common.js"> </script><script src="../libs/exe_export.js"> </script><script src="../libs/bootstrap/bootstrap.bundle.min.js"> </script><link rel="stylesheet" href="../libs/bootstrap/bootstrap.min.css">
+<script src="../idevices/text/text.js"></script><link rel="stylesheet" href="../idevices/text/text.css">
+<link rel="stylesheet" href="../content/css/base.css"><script src="../theme/style.js"> </script><link rel="stylesheet" href="../theme/style.css">
+<script src="../libs/SCORM_API_wrapper.js"></script>
+<script src="../libs/SCOFunctions.js"></script>
+</head>
+<body class="exe-export exe-scorm exe-scorm12" onload="loadPage()">
+<script>document.body.className+=" js"</script>
+<div class="exe-content exe-export pre-js siteNav-hidden"><main id="page-mx3ogaqb-cndt1109r" class="page"> 
+<header class="main-header">
+<div class="package-header"><p class="package-title">Curso GLPI</p></div>
+<div class="page-header"><h1 class="page-title">5 Copia de seguridad y restauración</h1></div>
+</header><div id="page-content-page-mx3ogaqb-cndt1109r" class="page-content">
+<article id="block-mx3ogcf6-x9dpyhz0y" class="box">
+<header class="box-head no-icon">
+<h1 class="box-title">Texto</h1>
+<button class="box-toggle box-toggle-on" title="Toggle content">
+<span>Toggle content</span>
+</button></header>
+<div class="box-content">
+<div id="idevice-1796067899106-y3aa9zeis" class="idevice_node text" data-idevice-path="../idevices/text/" data-idevice-type="text" data-idevice-component-type="json" data-idevice-json-data="{&quot;ideviceId&quot;:&quot;idevice-1796067899106-y3aa9zeis&quot;}">
+<div class="exe-text-template">
+    <p>1. Elementos críticos a respaldar en GLPI 11</p>
+<p><br />Para garantizar la recuperación completa ante fallos de la aplicación GLPI sin pérdida de información, es imprescindible respaldar de forma sincronizada dos bloques:</p>
+<p><br />- La base de datos MySQL (glpi): Contiene todo el inventario, usuarios, configuraciones de reglas, históricos de tickets y relaciones.</p>
+<p><br />- Los directorios de datos y configuración en disco:</p>
+<p><br /> - /var/www/glpi/config: Archivos de configuración (config_db.php) y clave de cifrado (glpicrypt.key).</p>
+<p><br /> - /var/www/glpi/files: Documentos adjuntos a las incidencias, logs, sesiones y volcados internos.</p>
+<p><br /> - /var/www/glpi/marketplace: Plugins instalados desde el catálogo oficial.</p>
+<p><br />2. Procedimiento de copia de seguridad</p>
+<p><br />Se realiza un volcado lógico de la base de datos mediante mysqldump y se empaquetan los directorios críticos junto con el volcado en un archivo comprimido .tar.gz fechado:<br />bash</p>
+<p><br /># 1. Volcado de la base de datos</p>
+<p><br />mysqldump -u glpi_user -p glpi &gt; /backups/glpi_db_$(date +%F).sql</p>
+<p><br /># 2. Empaquetado de archivos críticos y base de datos</p>
+<p><br />tar -czvf /backups/backup_completo_glpi_$(date +%F).tar.gz \<br />  /backups/glpi_db_$(date +%F).sql \<br />  /var/www/glpi/config \<br />  /var/www/glpi/files \<br />  /var/www/glpi/marketplace</p>
+<p><br />3. Prueba de restauración</p>
+<p><br />Para verificar la validez del respaldo, se simula una pérdida de datos eliminando registros de prueba/reinstalando sobre un entorno limpio y ejecutando el proceso inverso:<br />bash</p>
+<p><br /># 1. Descomprimir el paquete de respaldo</p>
+<p><br />tar -xzvf /backups/backup_completo_glpi_FECHA.tar.gz -C /</p>
+<p><br /># 2. Restaurar la base de datos</p>
+<p><br />mysql -u glpi_user -p glpi &lt; /backups/glpi_db_FECHA.sql</p>
+<p><br /># 3. Asegurar permisos del servidor web</p>
+<p><br />chown -R www-data:www-data /var/www/glpi/config /var/www/glpi/files /var/www/glpi/marketplace</p>
+<p><br />Tras recargar el navegador, se comprueba que todos los activos inventariados, incidencias, usuarios y configuraciones de la Academia Julio Verne vuelven a estar operativos.</p>
+</div>
+</div>
+</div>
+</article>
+</div></main>
+<footer id="siteFooter"><div id="siteFooterContent"> <div id="packageLicense" class="cc cc-by-sa"> <p> <span class="license-label">Licencia: </span><a href="https://creativecommons.org/licenses/by-sa/4.0/" class="license">Creative Commons: Reconocimiento - compartir igual 4.0</a></p>
+</div>
+</div></footer>
+</div>
+<p id="made-with-eXe"> <a href="https://exelearning.net/" target="_blank" rel="noopener"> <span>Creado con eXeLearning <span>(Ventana nueva)</span></span></a></p>
+</body>
+</html>
